@@ -1,0 +1,11101 @@
+{
+"general": {
+"version": "25"
+},
+"project": {
+"game": {
+"languages": {
+"english": "1",
+"os": "1",
+"native": "English",
+"default": "English"
+},
+"name": "perception",
+"version": "1.0.0",
+"width": "2390",
+"height": "1792",
+"label_color": "FFFFFF",
+"font_color_menu1": "FFFFFF",
+"font_color_menu2": "57E657",
+"font_color_menu3": "FFFF60",
+"font_color_menu4": "FFFFFF",
+"font_color_credits": "FFFFFF",
+"font_color_credits2": "57E657",
+"light_ambient": "255",
+"merge_audio_text": "1",
+"font": {
+"name": "Cartoon",
+"meta": {
+"aid": "f487de4ccab65111"
+},
+"textures": [
+{
+"aid": "8a49934110713741"
+}
+]
+},
+"savegame": {
+"chapters": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+},
+"dialog": {
+"speed": "Fast",
+"prompt_color": "FFFFFF",
+"prompt_door_color": "57E657",
+"def_choice_text_color": "FFFFFF",
+"def_choice_text_highlight_color": "57E657",
+"def_choice_back_color": "000000C0",
+"def_talk_text_color": "FFFFFF",
+"comics_talk_text_color": "FFFFFF",
+"movie_margin": "24",
+"movie_talk_text_color": "FFFFFF",
+"vn_choice_text_color": "FFFFFF",
+"vn_choice_text_highlight_color": "57E657",
+"vn_talk_name_color": "FFFFFF",
+"vn_talk_text_color": "FFFFFF",
+"cinematic_text_color": "FFFFFF",
+"cinematic_margin": "24",
+"layouts": {
+"comicsTalk": {
+"back": {
+"x": 42,
+"y": 42,
+"w": 42,
+"h": 42
+},
+"text": {
+"x": 42,
+"y": 42,
+"w": 42,
+"h": 42
+},
+"width": 128,
+"height": 128
+},
+"vnChoice": {
+"text": {
+"x": 83,
+"y": 55,
+"w": 83,
+"h": 55
+},
+"icon": {
+"x": 100,
+"y": 66,
+"w": 50,
+"h": 33
+},
+"width": 250,
+"height": 165
+}
+}
+},
+"configs": [
+{
+"platform": "WINDOWS",
+"name": "windows"
+},
+{
+"platform": "WINDOWS",
+"name": "play_windows"
+},
+{
+"platform": "WEB",
+"name": "play_web",
+"distribution": "Local"
+}
+],
+"palette": {
+"Blue": 16744448,
+"Brown": 2121888,
+"Cyan": 15266376,
+"DarkGreen": 32768,
+"Gold": 2138336,
+"Gray": 10398381,
+"Green": 5760599,
+"Magenta": 15357406,
+"Maroon": 160,
+"Orange": 33023,
+"Pink": 12632319,
+"Purple": 9519498,
+"Red": 3937500,
+"Silver": 12632256,
+"Yellow": 6356991,
+"White": 16777215,
+"User": 16777215,
+"user": 16777215
+},
+"layout": {
+"autosave": {
+"active": true,
+"width": 128,
+"height": 128
+},
+"bag": {
+"active": true,
+"x": 2200,
+"width": 189,
+"height": 186,
+"horz": 2,
+"rclick": true,
+"y": -5
+},
+"detach": {
+"y": 128,
+"width": 128,
+"height": 128,
+"horz": 2,
+"bag": "Enabled"
+},
+"items": {
+"active": true,
+"y": 1655,
+"width": 1820,
+"height": 150,
+"horz": 3,
+"vert": 2,
+"bag": "Enabled",
+"x": 8
+},
+"prompt": {
+"active": true,
+"x": 160,
+"y": 16,
+"width": 1500,
+"height": 32,
+"horz": 3
+},
+"magnify": {
+"active": true,
+"width": 400,
+"height": 400,
+"zoom": 200
+},
+"menu": {
+"active": true,
+"x": 2256,
+"y": 138,
+"width": 128,
+"height": 128,
+"horz": 2,
+"bag": "Enabled"
+},
+"players": {
+"x": 1688,
+"y": 256,
+"width": 128,
+"height": 512,
+"vert": 3,
+"bag": "Enabled"
+},
+"shutup": {
+"active": true,
+"x": 2253,
+"width": 128,
+"height": 128,
+"horz": 2,
+"y": 2
+}
+},
+"meta": {
+"nextAssetID": 33
+}
+},
+"puzzle": {
+"board": {
+"nextid": 17,
+"boxes": [
+{
+"type": 257,
+"id": 1,
+"name": "start",
+"x": 196,
+"y": 381,
+"plugs": [
+{
+"id": 2,
+"type": 3,
+"trgs": [
+6,
+12
+]
+}
+]
+},
+{
+"type": 260,
+"id": 3,
+"name": "end",
+"x": 923,
+"y": 428,
+"plugs": [
+{
+"id": 4,
+"type": 2
+}
+]
+},
+{
+"type": 256,
+"id": 5,
+"name": "#take_fluor",
+"x": 470,
+"y": 388,
+"plugs": [
+{
+"id": 6,
+"type": 2
+},
+{
+"id": 7,
+"type": 3,
+"trgs": [
+15
+]
+}
+]
+},
+{
+"type": 256,
+"id": 11,
+"name": "#take_fluor2",
+"x": 466,
+"y": 487,
+"plugs": [
+{
+"id": 12,
+"type": 2
+},
+{
+"id": 13,
+"type": 3,
+"trgs": [
+15
+]
+}
+]
+},
+{
+"type": 256,
+"id": 14,
+"name": "#take_fluor3",
+"x": 710,
+"y": 448,
+"plugs": [
+{
+"id": 15,
+"type": 2
+},
+{
+"id": 16,
+"type": 3,
+"trgs": [
+4
+]
+}
+]
+}
+]
+}
+},
+"logics": [
+{
+"sid": 2,
+"uid": "L_HOME",
+"graph": {
+"board": {
+"nextid": 3
+}
+}
+},
+{
+"sid": 3,
+"uid": "L_GAME",
+"content": {
+"start": true
+},
+"graph": {
+"board": {
+"nextid": 13,
+"boxes": [
+{
+"type": 1309,
+"id": 8,
+"x": 138,
+"y": 302,
+"plugs": [
+{
+"id": 9,
+"type": 3,
+"trgs": [
+11
+]
+}
+],
+"mode": "NEW"
+},
+{
+"type": 789,
+"id": 10,
+"x": 291,
+"y": 309,
+"plugs": [
+{
+"id": 11,
+"type": 2
+},
+{
+"id": 12,
+"type": 3
+}
+],
+"player": "P_HERO",
+"change": "True"
+}
+]
+}
+}
+},
+{
+"sid": 7,
+"uid": "L_ENTREE",
+"graph": {
+"board": {
+"nextid": 751,
+"x": -199,
+"y": -202,
+"boxes": [
+{
+"type": 1285,
+"id": 3,
+"x": 373,
+"y": 393,
+"plugs": [
+{
+"id": 4,
+"type": 3,
+"trgs": [
+10
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_ENTREE",
+"label": "PIED"
+},
+{
+"type": 1285,
+"id": 5,
+"x": 376,
+"y": 500,
+"plugs": [
+{
+"id": 6,
+"type": 3,
+"trgs": [
+34
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_ENTREE",
+"label": "SMILEY"
+},
+{
+"type": 513,
+"id": 9,
+"x": 526,
+"y": 396,
+"plugs": [
+{
+"id": 10,
+"type": 2
+},
+{
+"id": 11,
+"type": 3,
+"trgs": [
+25
+]
+}
+],
+"script": "lock",
+"plugCount": 1
+},
+{
+"type": 513,
+"id": 21,
+"x": 1258,
+"y": 417,
+"plugs": [
+{
+"id": 22,
+"type": 2
+},
+{
+"id": 23,
+"type": 3
+}
+],
+"script": "unlock",
+"plugCount": 1
+},
+{
+"type": 784,
+"id": 24,
+"x": 618,
+"y": 394,
+"plugs": [
+{
+"id": 25,
+"type": 2
+},
+{
+"id": 26,
+"type": 3,
+"trgs": [
+28
+]
+}
+],
+"scene": "S_ENTREE",
+"shot2": "PIED_ZOOM",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "3000",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 27,
+"x": 850,
+"y": 404,
+"plugs": [
+{
+"id": 28,
+"type": 2
+},
+{
+"id": 29,
+"type": 3,
+"trgs": [
+31
+]
+}
+],
+"dialog": "D_PIED",
+"sentence": "1"
+},
+{
+"type": 784,
+"id": 30,
+"x": 1114,
+"y": 390,
+"plugs": [
+{
+"id": 31,
+"type": 2
+},
+{
+"id": 32,
+"type": 3,
+"trgs": [
+22
+]
+}
+],
+"scene": "S_ENTREE",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "2000",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 33,
+"x": 516,
+"y": 515,
+"plugs": [
+{
+"id": 34,
+"type": 2
+},
+{
+"id": 35,
+"type": 3,
+"trgs": [
+37
+]
+}
+],
+"script": "lock",
+"plugCount": 1
+},
+{
+"type": 784,
+"id": 36,
+"x": 607,
+"y": 508,
+"plugs": [
+{
+"id": 37,
+"type": 2
+},
+{
+"id": 38,
+"type": 3,
+"trgs": [
+40
+]
+}
+],
+"scene": "S_ENTREE",
+"shot2": "SMILEY_ZOOM",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "3000",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 39,
+"x": 834,
+"y": 547,
+"plugs": [
+{
+"id": 40,
+"type": 2
+},
+{
+"id": 41,
+"type": 3,
+"trgs": [
+43
+]
+}
+],
+"dialog": "D_SMILEY",
+"sentence": "1"
+},
+{
+"type": 784,
+"id": 42,
+"x": 1032,
+"y": 537,
+"plugs": [
+{
+"id": 43,
+"type": 2
+},
+{
+"id": 44,
+"type": 3,
+"trgs": [
+46
+]
+}
+],
+"scene": "S_ENTREE",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "2000",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 45,
+"x": 1165,
+"y": 542,
+"plugs": [
+{
+"id": 46,
+"type": 2
+},
+{
+"id": 47,
+"type": 3
+}
+],
+"script": "unlock",
+"plugCount": 1
+},
+{
+"type": 775,
+"id": 84,
+"x": 541,
+"y": 791,
+"plugs": [
+{
+"id": 85,
+"type": 2
+},
+{
+"id": 86,
+"type": 3
+}
+],
+"scene": "S_SALON"
+},
+{
+"type": 1287,
+"id": 123,
+"x": 375,
+"y": 650,
+"plugs": [
+{
+"id": 124,
+"type": 3,
+"trgs": [
+126
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_ENTREE",
+"instance": "FLUOR"
+},
+{
+"type": 788,
+"id": 125,
+"x": 530,
+"y": 658,
+"plugs": [
+{
+"id": 126,
+"type": 2
+},
+{
+"id": 127,
+"type": 3,
+"trgs": [
+129
+]
+}
+],
+"player": "P_HERO",
+"item": "I_FLUOR",
+"instance": "O_FLUOR",
+"silent": "False"
+},
+{
+"type": 780,
+"id": 128,
+"x": 705,
+"y": 670,
+"plugs": [
+{
+"id": 129,
+"type": 2
+},
+{
+"id": 130,
+"type": 3
+}
+],
+"puzzle": "#take_fluor"
+},
+{
+"type": 1287,
+"id": 563,
+"x": 374,
+"y": 772,
+"plugs": [
+{
+"id": 564,
+"type": 3,
+"trgs": [
+85
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_ENTREE",
+"instance": "FLECHE_SALON"
+}
+]
+}
+}
+},
+{
+"sid": 9,
+"uid": "L_SALON",
+"graph": {
+"board": {
+"nextid": 24,
+"boxes": [
+{
+"type": 775,
+"id": 3,
+"x": 653,
+"y": 413,
+"plugs": [
+{
+"id": 4,
+"type": 2
+},
+{
+"id": 5,
+"type": 3
+}
+],
+"scene": "S_ENTREE"
+},
+{
+"type": 1287,
+"id": 6,
+"x": 486,
+"y": 394,
+"plugs": [
+{
+"id": 7,
+"type": 3,
+"trgs": [
+4
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_SALON",
+"instance": "FLECHE_SALON"
+},
+{
+"type": 1285,
+"id": 8,
+"x": 210,
+"y": 201,
+"plugs": [
+{
+"id": 9,
+"type": 3,
+"trgs": [
+22
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_SALON",
+"label": "CUISINA"
+},
+{
+"type": 775,
+"id": 21,
+"x": 331,
+"y": 203,
+"plugs": [
+{
+"id": 22,
+"type": 2
+},
+{
+"id": 23,
+"type": 3
+}
+],
+"scene": "S_CUISINE"
+}
+]
+}
+}
+},
+{
+"sid": 15,
+"uid": "L_EXTE",
+"graph": {
+"board": {
+"nextid": 47,
+"x": 117,
+"y": -8,
+"boxes": [
+{
+"type": 1285,
+"id": 8,
+"x": 134,
+"y": 276,
+"plugs": [
+{
+"id": 9,
+"type": 3,
+"trgs": [
+11
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_EXTE",
+"label": "DOOR"
+},
+{
+"type": 775,
+"id": 10,
+"x": 278,
+"y": 292,
+"plugs": [
+{
+"id": 11,
+"type": 2
+},
+{
+"id": 12,
+"type": 3
+}
+],
+"scene": "S_ENTREE"
+},
+{
+"type": 1285,
+"id": 13,
+"x": 225,
+"y": 472,
+"plugs": [
+{
+"id": 14,
+"type": 3,
+"trgs": [
+16
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_EXTE",
+"label": "PATRICK"
+},
+{
+"type": 784,
+"id": 15,
+"x": 364,
+"y": 464,
+"plugs": [
+{
+"id": 16,
+"type": 2
+},
+{
+"id": 17,
+"type": 3,
+"trgs": [
+19
+]
+}
+],
+"lock": true,
+"scene": "S_EXTE",
+"shot2": "PATRICK_SHOT",
+"instance2": "O_POLICIER",
+"zoom2": "200",
+"dx": "350",
+"dy": "450",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 18,
+"x": 541,
+"y": 483,
+"plugs": [
+{
+"id": 19,
+"type": 2
+},
+{
+"id": 20,
+"type": 3,
+"trgs": [
+22
+]
+}
+],
+"lock": true,
+"dialog": "D_PATRICK"
+},
+{
+"type": 784,
+"id": 21,
+"x": 677,
+"y": 470,
+"plugs": [
+{
+"id": 22,
+"type": 2
+},
+{
+"id": 23,
+"type": 3
+}
+],
+"scene": "S_EXTE",
+"zoom2": "100",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "False"
+}
+]
+}
+}
+},
+{
+"sid": 22,
+"uid": "L_CUISINE",
+"graph": {
+"board": {
+"nextid": 464,
+"x": 410,
+"y": -164,
+"boxes": [
+{
+"type": 513,
+"id": 27,
+"x": 326,
+"y": 13,
+"plugs": [
+{
+"id": 28,
+"type": 2
+},
+{
+"id": 29,
+"type": 3
+}
+],
+"script": "set nb_interrogatoires 0\r\nset deja_vu_ami 0\r\nset deja_vu_patron 0\r\nset deja_vu_mari 0\r\nset deja_vu_frere 0",
+"plugCount": 1
+},
+{
+"type": 257,
+"id": 61,
+"x": 192,
+"y": 3,
+"plugs": [
+{
+"id": 62,
+"type": 3,
+"trgs": [
+28
+]
+}
+]
+},
+{
+"type": 1028,
+"id": 78,
+"x": 378,
+"y": 135,
+"plugs": [
+{
+"id": 79,
+"type": 2
+},
+{
+"id": 80,
+"type": 3,
+"trgs": [
+86
+]
+},
+{
+"id": 81,
+"type": 3
+},
+{
+"id": 82,
+"type": 3
+},
+{
+"id": 83,
+"type": 3
+},
+{
+"id": 84,
+"type": 3
+}
+],
+"values": [
+"0",
+"1",
+"2",
+"3"
+],
+"variable": "deja_vu_patron"
+},
+{
+"type": 784,
+"id": 85,
+"x": 529,
+"y": 172,
+"plugs": [
+{
+"id": 86,
+"type": 2
+},
+{
+"id": 87,
+"type": 3,
+"trgs": [
+89
+]
+}
+],
+"lock": true,
+"scene": "S_CUISINE",
+"shot2": "PATRON_SHOT",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 88,
+"x": 720,
+"y": 195,
+"plugs": [
+{
+"id": 89,
+"type": 2
+},
+{
+"id": 90,
+"type": 3,
+"trgs": [
+92
+]
+}
+],
+"lock": true,
+"dialog": "D_CHARLE"
+},
+{
+"type": 784,
+"id": 91,
+"x": 831,
+"y": 183,
+"plugs": [
+{
+"id": 92,
+"type": 2
+},
+{
+"id": 93,
+"type": 3,
+"trgs": [
+95
+]
+}
+],
+"scene": "S_CUISINE",
+"zoom2": "100",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 94,
+"x": 971,
+"y": 190,
+"plugs": [
+{
+"id": 95,
+"type": 2
+},
+{
+"id": 96,
+"type": 3
+}
+],
+"script": "set deja_vu_patron 1\r\nadd nb_interrogatoires 1",
+"plugCount": 1
+},
+{
+"type": 1028,
+"id": 108,
+"x": 385,
+"y": 351,
+"plugs": [
+{
+"id": 109,
+"type": 2
+},
+{
+"id": 110,
+"type": 3,
+"trgs": [
+116
+]
+},
+{
+"id": 111,
+"type": 3
+},
+{
+"id": 112,
+"type": 3
+},
+{
+"id": 113,
+"type": 3
+},
+{
+"id": 114,
+"type": 3
+}
+],
+"values": [
+"0",
+"1",
+"2",
+"3"
+],
+"variable": "deja_vu_mari"
+},
+{
+"type": 784,
+"id": 115,
+"x": 536,
+"y": 388,
+"plugs": [
+{
+"id": 116,
+"type": 2
+},
+{
+"id": 117,
+"type": 3,
+"trgs": [
+119
+]
+}
+],
+"lock": true,
+"scene": "S_CUISINE",
+"shot2": "MARI_SHOT",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 118,
+"x": 727,
+"y": 411,
+"plugs": [
+{
+"id": 119,
+"type": 2
+},
+{
+"id": 120,
+"type": 3,
+"trgs": [
+122
+]
+}
+],
+"lock": true,
+"dialog": "D_MARK"
+},
+{
+"type": 784,
+"id": 121,
+"x": 838,
+"y": 399,
+"plugs": [
+{
+"id": 122,
+"type": 2
+},
+{
+"id": 123,
+"type": 3,
+"trgs": [
+125
+]
+}
+],
+"scene": "S_CUISINE",
+"zoom2": "100",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 124,
+"x": 978,
+"y": 406,
+"plugs": [
+{
+"id": 125,
+"type": 2
+},
+{
+"id": 126,
+"type": 3
+}
+],
+"script": "set deja_vu_mari 1\r\nadd nb_interrogatoires 1",
+"plugCount": 1
+},
+{
+"type": 1028,
+"id": 129,
+"x": 387,
+"y": 590,
+"plugs": [
+{
+"id": 130,
+"type": 2
+},
+{
+"id": 131,
+"type": 3,
+"trgs": [
+137
+]
+},
+{
+"id": 132,
+"type": 3
+},
+{
+"id": 133,
+"type": 3
+},
+{
+"id": 134,
+"type": 3
+},
+{
+"id": 135,
+"type": 3
+}
+],
+"values": [
+"0",
+"1",
+"2",
+"3"
+],
+"variable": "deja_vu_frere"
+},
+{
+"type": 784,
+"id": 136,
+"x": 539,
+"y": 626,
+"plugs": [
+{
+"id": 137,
+"type": 2
+},
+{
+"id": 138,
+"type": 3,
+"trgs": [
+140
+]
+}
+],
+"lock": true,
+"scene": "S_CUISINE",
+"shot2": "FRERE_SHOT",
+"zoom2": "200",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 139,
+"x": 729,
+"y": 650,
+"plugs": [
+{
+"id": 140,
+"type": 2
+},
+{
+"id": 141,
+"type": 3,
+"trgs": [
+143
+]
+}
+],
+"lock": true,
+"dialog": "D_TIMOTE"
+},
+{
+"type": 784,
+"id": 142,
+"x": 840,
+"y": 638,
+"plugs": [
+{
+"id": 143,
+"type": 2
+},
+{
+"id": 144,
+"type": 3,
+"trgs": [
+146
+]
+}
+],
+"scene": "S_CUISINE",
+"zoom2": "100",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 145,
+"x": 980,
+"y": 645,
+"plugs": [
+{
+"id": 146,
+"type": 2
+},
+{
+"id": 147,
+"type": 3
+}
+],
+"script": "set deja_vu_frere 1\r\nadd nb_interrogatoires 1",
+"plugCount": 1
+},
+{
+"type": 1028,
+"id": 150,
+"x": 393,
+"y": 843,
+"plugs": [
+{
+"id": 151,
+"type": 2
+},
+{
+"id": 152,
+"type": 3,
+"trgs": [
+158
+]
+},
+{
+"id": 153,
+"type": 3
+},
+{
+"id": 154,
+"type": 3
+},
+{
+"id": 155,
+"type": 3
+},
+{
+"id": 156,
+"type": 3
+}
+],
+"values": [
+"0",
+"1",
+"2",
+"3"
+],
+"variable": "deja_vu_ami"
+},
+{
+"type": 784,
+"id": 157,
+"x": 544,
+"y": 880,
+"plugs": [
+{
+"id": 158,
+"type": 2
+},
+{
+"id": 159,
+"type": 3,
+"trgs": [
+161
+]
+}
+],
+"lock": true,
+"scene": "S_CUISINE",
+"shot2": "AMI_SHOT",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "True"
+},
+{
+"type": 781,
+"id": 160,
+"x": 735,
+"y": 903,
+"plugs": [
+{
+"id": 161,
+"type": 2
+},
+{
+"id": 162,
+"type": 3,
+"trgs": [
+164
+]
+}
+],
+"lock": true,
+"dialog": "D_XAVIER"
+},
+{
+"type": 784,
+"id": 163,
+"x": 846,
+"y": 891,
+"plugs": [
+{
+"id": 164,
+"type": 2
+},
+{
+"id": 165,
+"type": 3,
+"trgs": [
+167
+]
+}
+],
+"scene": "S_CUISINE",
+"zoom2": "100",
+"dx": "0",
+"dy": "0",
+"fade_out": "False",
+"fade_in": "False",
+"duration": "500",
+"endless": "False"
+},
+{
+"type": 513,
+"id": 166,
+"x": 986,
+"y": 898,
+"plugs": [
+{
+"id": 167,
+"type": 2
+},
+{
+"id": 168,
+"type": 3
+}
+],
+"script": "set deja_vu_ami 1\r\nadd nb_interrogatoires 1",
+"plugCount": 1
+},
+{
+"type": 1028,
+"id": 171,
+"x": 338,
+"y": 1237,
+"plugs": [
+{
+"id": 172,
+"type": 2
+},
+{
+"id": 173,
+"type": 3,
+"trgs": [
+269
+]
+},
+{
+"id": 174,
+"type": 3,
+"trgs": [
+269
+]
+},
+{
+"id": 175,
+"type": 3,
+"trgs": [
+269
+]
+},
+{
+"id": 176,
+"type": 3,
+"trgs": [
+317
+]
+},
+{
+"id": 177,
+"type": 3,
+"trgs": [
+269
+]
+}
+],
+"values": [
+"0",
+"1",
+"2",
+"4"
+],
+"variable": "nb_interrogatoires"
+},
+{
+"type": 781,
+"id": 268,
+"x": 526,
+"y": 1197,
+"plugs": [
+{
+"id": 269,
+"type": 2
+},
+{
+"id": 270,
+"type": 3
+}
+],
+"lock": true,
+"dialog": "D_TALK_LOCKED",
+"sentence": "2"
+},
+{
+"type": 781,
+"id": 316,
+"x": 533,
+"y": 1337,
+"plugs": [
+{
+"id": 317,
+"type": 2
+},
+{
+"id": 318,
+"type": 3
+}
+],
+"lock": true,
+"dialog": "D_PATRICK_CUISINE"
+},
+{
+"type": 1285,
+"id": 319,
+"x": 180,
+"y": 122,
+"plugs": [
+{
+"id": 320,
+"type": 3,
+"trgs": [
+79
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_CUISINE",
+"label": "PATRON"
+},
+{
+"type": 1285,
+"id": 321,
+"x": 186,
+"y": 348,
+"plugs": [
+{
+"id": 322,
+"type": 3,
+"trgs": [
+109
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_CUISINE",
+"label": "MARI"
+},
+{
+"type": 1285,
+"id": 323,
+"x": 165,
+"y": 578,
+"plugs": [
+{
+"id": 324,
+"type": 3,
+"trgs": [
+130
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_CUISINE",
+"label": "FRERE"
+},
+{
+"type": 1285,
+"id": 325,
+"x": 182,
+"y": 834,
+"plugs": [
+{
+"id": 326,
+"type": 3,
+"trgs": [
+151
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_CUISINE",
+"label": "AMI"
+},
+{
+"type": 1285,
+"id": 327,
+"x": 198,
+"y": 1227,
+"plugs": [
+{
+"id": 328,
+"type": 3,
+"trgs": [
+172
+]
+}
+],
+"var_cmp": "==",
+"scene": "S_CUISINE",
+"label": "PATRICK"
+}
+]
+}
+}
+}
+],
+"scenes": [
+{
+"sid": 1,
+"uid": "S_HOME",
+"content": {
+"light_ambient": -1,
+"light_blur": -1,
+"nextID": 2,
+"zoom": 45
+},
+"layers": {
+"BACK": {
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100,
+"image": {
+"aid": "78bb25dedc3957cd"
+},
+"texture": {
+"width": 1920,
+"height": 1080,
+"rects": [
+{
+"w": 1920,
+"h": 1080
+}
+],
+"textures": [
+{
+"aid": "a63e2cab439de1c0"
+}
+]
+}
+},
+"MA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+}
+},
+"instances": [
+{
+"uid": "O_HERO",
+"id": 1,
+"x": 955,
+"y": 606,
+"parallax": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+]
+},
+{
+"sid": 6,
+"uid": "S_ENTREE",
+"content": {
+"light_ambient": -1,
+"light_blur": -1,
+"zoom": 45,
+"nextID": 13,
+"x": -218,
+"y": 147
+},
+"layers": {
+"BACK": {
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100,
+"image": {
+"aid": "efbe0e87ac39efd6"
+},
+"texture": {
+"width": 2390,
+"height": 1792,
+"rects": [
+{
+"w": 2390,
+"h": 1792
+}
+],
+"textures": [
+{
+"aid": "ada4ba26c7474b59"
+}
+]
+}
+},
+"MA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+}
+},
+"instances": [
+{
+"name": "HERO",
+"uid": "O_HERO",
+"id": 6,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1033,
+"y": 1681,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"depths": [
+{
+"a": 100,
+"b": 100
+},
+{
+"y": 1792,
+"a": 324,
+"b": 100
+}
+]
+},
+{
+"name": "FLUOR",
+"depths": [
+{
+"a": 36,
+"b": 100
+},
+{
+"y": 1792,
+"a": 7,
+"b": 100
+}
+],
+"uid": "O_FLUOR",
+"id": 11,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1688,
+"y": 1528,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "FLECHE_SALON",
+"depths": [
+{
+"a": 400,
+"b": 100
+},
+{
+"y": 1792,
+"a": 400,
+"b": 100
+}
+],
+"uid": "O_FLECHE_SALON",
+"id": 12,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 843,
+"y": 905,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+],
+"labels": [
+{
+"name": "SMILEY",
+"id": 1,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 860,
+"y": 445,
+"width": 275,
+"height": 278
+},
+{
+"name": "PIED",
+"id": 3,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1199,
+"y": 1152,
+"width": 100,
+"height": 264
+}
+],
+"shots": [
+{
+"name": "SMILEY_ZOOM",
+"id": 2,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1011,
+"y": 621,
+"width": 775,
+"height": 100
+},
+{
+"name": "PIED_ZOOM",
+"id": 4,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1254,
+"y": 1265,
+"width": 482,
+"height": 100
+}
+]
+},
+{
+"sid": 8,
+"uid": "S_SALON",
+"content": {
+"light_ambient": -1,
+"light_blur": -1,
+"zoom": 45,
+"nextID": 4,
+"x": -276,
+"y": 7
+},
+"layers": {
+"BACK": {
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100,
+"image": {
+"aid": "f744608c30bf2455"
+},
+"texture": {
+"width": 2390,
+"height": 1792,
+"rects": [
+{
+"w": 2390,
+"h": 1792
+}
+],
+"textures": [
+{
+"aid": "bd3651f8f66474a7"
+}
+]
+}
+},
+"MA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+}
+},
+"instances": [
+{
+"name": "FLECHE_SALON",
+"depths": [
+{
+"a": 400,
+"b": 100
+},
+{
+"y": 1792,
+"a": 400,
+"b": 100
+}
+],
+"uid": "O_FLECHE_SALON",
+"id": 1,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 958,
+"y": 1780,
+"parallax": 100,
+"opacity": 100,
+"angle": 270,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "HERO",
+"depths": [
+{
+"a": 186,
+"b": 100
+},
+{
+"y": 1792,
+"a": 191,
+"b": 100
+}
+],
+"uid": "O_HERO",
+"id": 2,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 991,
+"y": 1571,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+],
+"labels": [
+{
+"name": "CUISINA",
+"id": 3,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1466,
+"y": 1002,
+"width": 825,
+"height": 635,
+"title": {
+"en": "allez dans la cuisine"
+}
+}
+]
+},
+{
+"sid": 14,
+"uid": "S_EXTE",
+"content": {
+"light_ambient": -1,
+"light_blur": -1,
+"zoom": 45,
+"x": 320,
+"y": 300,
+"nextID": 8
+},
+"layers": {
+"BACK": {
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100,
+"image": {
+"aid": "8570f81196499b9a"
+},
+"texture": {
+"width": 2390,
+"height": 1792,
+"rects": [
+{
+"w": 2390,
+"h": 1792
+}
+],
+"textures": [
+{
+"aid": "8353694bf15c2db6"
+}
+]
+}
+},
+"MA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+}
+},
+"instances": [
+{
+"name": "HERO",
+"depths": [
+{
+"a": 100,
+"b": 100
+},
+{
+"y": 1792,
+"a": 400,
+"b": 100
+}
+],
+"uid": "O_HERO",
+"id": 2,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 928,
+"y": 1724,
+"parallax": 100,
+"opacity": 100,
+"speed_x": 100,
+"speed_y": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{
+"cells": [
+{
+"col": 67,
+"row": 76
+},
+{
+"col": 67,
+"row": 77
+},
+{
+"col": 68,
+"row": 76
+},
+{
+"col": 68,
+"row": 77
+},
+{
+"col": 67,
+"row": 78
+},
+{
+"col": 68,
+"row": 78
+},
+{
+"col": 68,
+"row": 79
+},
+{
+"col": 69,
+"row": 78
+},
+{
+"col": 69,
+"row": 79
+},
+{
+"col": 70,
+"row": 78
+},
+{
+"col": 70,
+"row": 79
+},
+{
+"col": 70,
+"row": 80
+},
+{
+"col": 71,
+"row": 79
+},
+{
+"col": 71,
+"row": 80
+},
+{
+"col": 70,
+"row": 81
+},
+{
+"col": 71,
+"row": 81
+},
+{
+"col": 69,
+"row": 80
+},
+{
+"col": 68,
+"row": 80
+},
+{
+"col": 66,
+"row": 78
+},
+{
+"col": 66,
+"row": 79
+},
+{
+"col": 67,
+"row": 79
+},
+{
+"col": 66,
+"row": 77
+},
+{
+"col": 65,
+"row": 77
+},
+{
+"col": 65,
+"row": 78
+},
+{
+"col": 69,
+"row": 81
+},
+{
+"col": 68,
+"row": 81
+},
+{
+"col": 67,
+"row": 80
+},
+{
+"col": 67,
+"row": 81
+},
+{
+"col": 66,
+"row": 80
+},
+{
+"col": 66,
+"row": 81
+},
+{
+"col": 65,
+"row": 80
+},
+{
+"col": 65,
+"row": 81
+},
+{
+"col": 64,
+"row": 80
+},
+{
+"col": 64,
+"row": 81
+},
+{
+"col": 63,
+"row": 80
+},
+{
+"col": 63,
+"row": 81
+},
+{
+"col": 62,
+"row": 80
+},
+{
+"col": 62,
+"row": 81
+},
+{
+"col": 61,
+"row": 81
+},
+{
+"col": 61,
+"row": 82
+},
+{
+"col": 62,
+"row": 82
+},
+{
+"col": 60,
+"row": 82
+},
+{
+"col": 60,
+"row": 83
+},
+{
+"col": 61,
+"row": 83
+},
+{
+"col": 59,
+"row": 82
+},
+{
+"col": 59,
+"row": 83
+},
+{
+"col": 58,
+"row": 82
+},
+{
+"col": 58,
+"row": 83
+},
+{
+"col": 57,
+"row": 83
+},
+{
+"col": 57,
+"row": 84
+},
+{
+"col": 58,
+"row": 84
+},
+{
+"col": 56,
+"row": 83
+},
+{
+"col": 56,
+"row": 84
+},
+{
+"col": 55,
+"row": 83
+},
+{
+"col": 55,
+"row": 84
+},
+{
+"col": 55,
+"row": 85
+},
+{
+"col": 56,
+"row": 85
+},
+{
+"col": 54,
+"row": 84
+},
+{
+"col": 54,
+"row": 85
+},
+{
+"col": 53,
+"row": 85
+},
+{
+"col": 53,
+"row": 86
+},
+{
+"col": 54,
+"row": 86
+},
+{
+"col": 52,
+"row": 85
+},
+{
+"col": 52,
+"row": 86
+},
+{
+"col": 51,
+"row": 86
+},
+{
+"col": 51,
+"row": 87
+},
+{
+"col": 52,
+"row": 87
+},
+{
+"col": 50,
+"row": 86
+},
+{
+"col": 50,
+"row": 87
+},
+{
+"col": 49,
+"row": 86
+},
+{
+"col": 49,
+"row": 87
+},
+{
+"col": 48,
+"row": 87
+},
+{
+"col": 48,
+"row": 88
+},
+{
+"col": 49,
+"row": 88
+},
+{
+"col": 47,
+"row": 87
+},
+{
+"col": 47,
+"row": 88
+},
+{
+"col": 46,
+"row": 88
+},
+{
+"col": 46,
+"row": 89
+},
+{
+"col": 47,
+"row": 89
+},
+{
+"col": 45,
+"row": 88
+},
+{
+"col": 45,
+"row": 89
+},
+{
+"col": 44,
+"row": 88
+},
+{
+"col": 44,
+"row": 89
+},
+{
+"col": 44,
+"row": 90
+},
+{
+"col": 45,
+"row": 90
+},
+{
+"col": 43,
+"row": 89
+},
+{
+"col": 43,
+"row": 90
+},
+{
+"col": 42,
+"row": 89
+},
+{
+"col": 42,
+"row": 90
+},
+{
+"col": 55,
+"row": 86
+},
+{
+"col": 57,
+"row": 85
+},
+{
+"col": 59,
+"row": 84
+},
+{
+"col": 62,
+"row": 83
+},
+{
+"col": 63,
+"row": 82
+},
+{
+"col": 64,
+"row": 79
+},
+{
+"col": 65,
+"row": 79
+},
+{
+"col": 61,
+"row": 80
+},
+{
+"col": 60,
+"row": 81
+},
+{
+"col": 59,
+"row": 81
+},
+{
+"col": 57,
+"row": 82
+},
+{
+"col": 56,
+"row": 82
+},
+{
+"col": 54,
+"row": 83
+},
+{
+"col": 53,
+"row": 84
+},
+{
+"col": 52,
+"row": 84
+},
+{
+"col": 51,
+"row": 85
+},
+{
+"col": 50,
+"row": 85
+},
+{
+"col": 48,
+"row": 86
+},
+{
+"col": 46,
+"row": 87
+},
+{
+"col": 42,
+"row": 88
+},
+{
+"col": 43,
+"row": 88
+},
+{
+"col": 41,
+"row": 89
+},
+{
+"col": 41,
+"row": 90
+},
+{
+"col": 40,
+"row": 89
+},
+{
+"col": 40,
+"row": 90
+},
+{
+"col": 39,
+"row": 89
+},
+{
+"col": 39,
+"row": 90
+},
+{
+"col": 39,
+"row": 91
+},
+{
+"col": 40,
+"row": 91
+},
+{
+"col": 38,
+"row": 90
+},
+{
+"col": 38,
+"row": 91
+},
+{
+"col": 39,
+"row": 92
+},
+{
+"col": 40,
+"row": 92
+},
+{
+"col": 41,
+"row": 91
+},
+{
+"col": 41,
+"row": 92
+},
+{
+"col": 42,
+"row": 92
+},
+{
+"col": 42,
+"row": 93
+},
+{
+"col": 43,
+"row": 92
+},
+{
+"col": 43,
+"row": 93
+},
+{
+"col": 44,
+"row": 92
+},
+{
+"col": 44,
+"row": 93
+},
+{
+"col": 45,
+"row": 92
+},
+{
+"col": 45,
+"row": 93
+},
+{
+"col": 47,
+"row": 93
+},
+{
+"col": 47,
+"row": 94
+},
+{
+"col": 48,
+"row": 93
+},
+{
+"col": 48,
+"row": 94
+},
+{
+"col": 48,
+"row": 95
+},
+{
+"col": 49,
+"row": 94
+},
+{
+"col": 49,
+"row": 95
+},
+{
+"col": 50,
+"row": 94
+},
+{
+"col": 50,
+"row": 95
+},
+{
+"col": 51,
+"row": 94
+},
+{
+"col": 51,
+"row": 95
+},
+{
+"col": 51,
+"row": 96
+},
+{
+"col": 52,
+"row": 95
+},
+{
+"col": 52,
+"row": 96
+},
+{
+"col": 53,
+"row": 95
+},
+{
+"col": 53,
+"row": 96
+},
+{
+"col": 53,
+"row": 97
+},
+{
+"col": 54,
+"row": 96
+},
+{
+"col": 54,
+"row": 97
+},
+{
+"col": 54,
+"row": 98
+},
+{
+"col": 55,
+"row": 97
+},
+{
+"col": 55,
+"row": 98
+},
+{
+"col": 56,
+"row": 97
+},
+{
+"col": 56,
+"row": 98
+},
+{
+"col": 55,
+"row": 99
+},
+{
+"col": 56,
+"row": 99
+},
+{
+"col": 56,
+"row": 100
+},
+{
+"col": 57,
+"row": 99
+},
+{
+"col": 57,
+"row": 100
+},
+{
+"col": 57,
+"row": 101
+},
+{
+"col": 58,
+"row": 100
+},
+{
+"col": 58,
+"row": 101
+},
+{
+"col": 57,
+"row": 102
+},
+{
+"col": 58,
+"row": 102
+},
+{
+"col": 58,
+"row": 103
+},
+{
+"col": 59,
+"row": 102
+},
+{
+"col": 59,
+"row": 103
+},
+{
+"col": 59,
+"row": 104
+},
+{
+"col": 60,
+"row": 103
+},
+{
+"col": 60,
+"row": 104
+},
+{
+"col": 61,
+"row": 103
+},
+{
+"col": 61,
+"row": 104
+},
+{
+"col": 60,
+"row": 105
+},
+{
+"col": 61,
+"row": 105
+},
+{
+"col": 62,
+"row": 104
+},
+{
+"col": 62,
+"row": 105
+},
+{
+"col": 61,
+"row": 106
+},
+{
+"col": 62,
+"row": 106
+},
+{
+"col": 61,
+"row": 107
+},
+{
+"col": 62,
+"row": 107
+},
+{
+"col": 60,
+"row": 106
+},
+{
+"col": 59,
+"row": 105
+},
+{
+"col": 58,
+"row": 104
+},
+{
+"col": 57,
+"row": 103
+},
+{
+"col": 56,
+"row": 101
+},
+{
+"col": 56,
+"row": 102
+},
+{
+"col": 55,
+"row": 100
+},
+{
+"col": 55,
+"row": 101
+},
+{
+"col": 54,
+"row": 99
+},
+{
+"col": 54,
+"row": 100
+},
+{
+"col": 53,
+"row": 98
+},
+{
+"col": 52,
+"row": 97
+},
+{
+"col": 52,
+"row": 98
+},
+{
+"col": 51,
+"row": 97
+},
+{
+"col": 50,
+"row": 96
+},
+{
+"col": 49,
+"row": 93
+},
+{
+"col": 48,
+"row": 92
+},
+{
+"col": 49,
+"row": 92
+},
+{
+"col": 47,
+"row": 92
+},
+{
+"col": 46,
+"row": 92
+},
+{
+"col": 46,
+"row": 93
+},
+{
+"col": 46,
+"row": 91
+},
+{
+"col": 47,
+"row": 91
+},
+{
+"col": 45,
+"row": 91
+},
+{
+"col": 47,
+"row": 95
+},
+{
+"col": 48,
+"row": 96
+},
+{
+"col": 49,
+"row": 96
+},
+{
+"col": 50,
+"row": 98
+},
+{
+"col": 50,
+"row": 99
+},
+{
+"col": 51,
+"row": 98
+},
+{
+"col": 51,
+"row": 99
+},
+{
+"col": 51,
+"row": 100
+},
+{
+"col": 52,
+"row": 99
+},
+{
+"col": 52,
+"row": 100
+},
+{
+"col": 53,
+"row": 99
+},
+{
+"col": 53,
+"row": 100
+},
+{
+"col": 54,
+"row": 102
+},
+{
+"col": 54,
+"row": 103
+},
+{
+"col": 55,
+"row": 102
+},
+{
+"col": 55,
+"row": 103
+},
+{
+"col": 55,
+"row": 104
+},
+{
+"col": 56,
+"row": 103
+},
+{
+"col": 56,
+"row": 104
+},
+{
+"col": 56,
+"row": 105
+},
+{
+"col": 57,
+"row": 104
+},
+{
+"col": 57,
+"row": 105
+},
+{
+"col": 56,
+"row": 106
+},
+{
+"col": 57,
+"row": 106
+},
+{
+"col": 58,
+"row": 105
+},
+{
+"col": 58,
+"row": 106
+},
+{
+"col": 53,
+"row": 101
+},
+{
+"col": 53,
+"row": 102
+},
+{
+"col": 54,
+"row": 101
+},
+{
+"col": 52,
+"row": 101
+},
+{
+"col": 49,
+"row": 97
+},
+{
+"col": 49,
+"row": 98
+},
+{
+"col": 50,
+"row": 97
+},
+{
+"col": 46,
+"row": 94
+},
+{
+"col": 44,
+"row": 91
+},
+{
+"col": 43,
+"row": 91
+},
+{
+"col": 42,
+"row": 91
+},
+{
+"col": 44,
+"row": 94
+},
+{
+"col": 45,
+"row": 94
+},
+{
+"col": 46,
+"row": 95
+},
+{
+"col": 46,
+"row": 96
+},
+{
+"col": 47,
+"row": 96
+},
+{
+"col": 48,
+"row": 98
+},
+{
+"col": 48,
+"row": 99
+},
+{
+"col": 49,
+"row": 99
+},
+{
+"col": 50,
+"row": 100
+},
+{
+"col": 50,
+"row": 101
+},
+{
+"col": 51,
+"row": 101
+},
+{
+"col": 51,
+"row": 102
+},
+{
+"col": 52,
+"row": 102
+},
+{
+"col": 53,
+"row": 103
+},
+{
+"col": 53,
+"row": 104
+},
+{
+"col": 54,
+"row": 104
+},
+{
+"col": 54,
+"row": 105
+},
+{
+"col": 55,
+"row": 105
+},
+{
+"col": 55,
+"row": 106
+},
+{
+"col": 57,
+"row": 107
+},
+{
+"col": 58,
+"row": 107
+},
+{
+"col": 58,
+"row": 108
+},
+{
+"col": 59,
+"row": 107
+},
+{
+"col": 59,
+"row": 108
+},
+{
+"col": 59,
+"row": 109
+},
+{
+"col": 60,
+"row": 108
+},
+{
+"col": 60,
+"row": 109
+},
+{
+"col": 61,
+"row": 108
+},
+{
+"col": 61,
+"row": 109
+},
+{
+"col": 48,
+"row": 97
+},
+{
+"col": 59,
+"row": 106
+},
+{
+"col": 60,
+"row": 107
+},
+{
+"col": 62,
+"row": 108
+},
+{
+"col": 62,
+"row": 109
+},
+{
+"col": 63,
+"row": 109
+},
+{
+"col": 63,
+"row": 110
+},
+{
+"col": 64,
+"row": 109
+},
+{
+"col": 64,
+"row": 110
+},
+{
+"col": 64,
+"row": 111
+},
+{
+"col": 65,
+"row": 110
+},
+{
+"col": 65,
+"row": 111
+},
+{
+"col": 65,
+"row": 112
+},
+{
+"col": 66,
+"row": 111
+},
+{
+"col": 66,
+"row": 112
+},
+{
+"col": 67,
+"row": 111
+},
+{
+"col": 67,
+"row": 112
+},
+{
+"col": 66,
+"row": 110
+},
+{
+"col": 67,
+"row": 110
+},
+{
+"col": 65,
+"row": 109
+},
+{
+"col": 66,
+"row": 109
+},
+{
+"col": 64,
+"row": 108
+},
+{
+"col": 65,
+"row": 108
+},
+{
+"col": 63,
+"row": 107
+},
+{
+"col": 63,
+"row": 108
+},
+{
+"col": 64,
+"row": 107
+},
+{
+"col": 63,
+"row": 106
+},
+{
+"col": 60,
+"row": 102
+},
+{
+"col": 59,
+"row": 101
+},
+{
+"col": 57,
+"row": 98
+},
+{
+"col": 55,
+"row": 96
+},
+{
+"col": 54,
+"row": 95
+},
+{
+"col": 52,
+"row": 94
+},
+{
+"col": 53,
+"row": 94
+},
+{
+"col": 51,
+"row": 93
+},
+{
+"col": 52,
+"row": 93
+},
+{
+"col": 51,
+"row": 92
+},
+{
+"col": 52,
+"row": 92
+},
+{
+"col": 50,
+"row": 91
+},
+{
+"col": 50,
+"row": 92
+},
+{
+"col": 51,
+"row": 91
+},
+{
+"col": 49,
+"row": 90
+},
+{
+"col": 49,
+"row": 91
+},
+{
+"col": 50,
+"row": 90
+},
+{
+"col": 49,
+"row": 89
+},
+{
+"col": 50,
+"row": 89
+},
+{
+"col": 48,
+"row": 89
+},
+{
+"col": 48,
+"row": 90
+},
+{
+"col": 53,
+"row": 93
+},
+{
+"col": 54,
+"row": 94
+},
+{
+"col": 55,
+"row": 95
+},
+{
+"col": 56,
+"row": 96
+},
+{
+"col": 57,
+"row": 97
+},
+{
+"col": 58,
+"row": 98
+},
+{
+"col": 58,
+"row": 99
+},
+{
+"col": 59,
+"row": 98
+},
+{
+"col": 59,
+"row": 99
+},
+{
+"col": 59,
+"row": 100
+},
+{
+"col": 60,
+"row": 99
+},
+{
+"col": 60,
+"row": 100
+},
+{
+"col": 60,
+"row": 101
+},
+{
+"col": 61,
+"row": 100
+},
+{
+"col": 61,
+"row": 101
+},
+{
+"col": 61,
+"row": 102
+},
+{
+"col": 62,
+"row": 101
+},
+{
+"col": 62,
+"row": 102
+},
+{
+"col": 62,
+"row": 103
+},
+{
+"col": 63,
+"row": 102
+},
+{
+"col": 63,
+"row": 103
+},
+{
+"col": 64,
+"row": 102
+},
+{
+"col": 64,
+"row": 103
+},
+{
+"col": 63,
+"row": 104
+},
+{
+"col": 64,
+"row": 104
+},
+{
+"col": 65,
+"row": 103
+},
+{
+"col": 65,
+"row": 104
+},
+{
+"col": 50,
+"row": 93
+},
+{
+"col": 48,
+"row": 91
+},
+{
+"col": 46,
+"row": 90
+},
+{
+"col": 47,
+"row": 90
+},
+{
+"col": 44,
+"row": 87
+},
+{
+"col": 45,
+"row": 87
+},
+{
+"col": 43,
+"row": 87
+},
+{
+"col": 43,
+"row": 86
+},
+{
+"col": 44,
+"row": 86
+},
+{
+"col": 42,
+"row": 86
+},
+{
+"col": 42,
+"row": 87
+},
+{
+"col": 55,
+"row": 82
+},
+{
+"col": 58,
+"row": 81
+},
+{
+"col": 60,
+"row": 80
+},
+{
+"col": 62,
+"row": 79
+},
+{
+"col": 63,
+"row": 79
+},
+{
+"col": 64,
+"row": 78
+},
+{
+"col": 64,
+"row": 77
+},
+{
+"col": 63,
+"row": 78
+},
+{
+"col": 61,
+"row": 79
+},
+{
+"col": 60,
+"row": 79
+},
+{
+"col": 58,
+"row": 80
+},
+{
+"col": 59,
+"row": 80
+},
+{
+"col": 57,
+"row": 80
+},
+{
+"col": 57,
+"row": 81
+},
+{
+"col": 56,
+"row": 80
+},
+{
+"col": 56,
+"row": 81
+},
+{
+"col": 54,
+"row": 81
+},
+{
+"col": 54,
+"row": 82
+},
+{
+"col": 55,
+"row": 81
+},
+{
+"col": 53,
+"row": 82
+},
+{
+"col": 53,
+"row": 83
+},
+{
+"col": 52,
+"row": 82
+},
+{
+"col": 52,
+"row": 83
+},
+{
+"col": 51,
+"row": 83
+},
+{
+"col": 51,
+"row": 84
+},
+{
+"col": 50,
+"row": 83
+},
+{
+"col": 50,
+"row": 84
+},
+{
+"col": 49,
+"row": 83
+},
+{
+"col": 49,
+"row": 84
+},
+{
+"col": 47,
+"row": 84
+},
+{
+"col": 47,
+"row": 85
+},
+{
+"col": 48,
+"row": 84
+},
+{
+"col": 48,
+"row": 85
+},
+{
+"col": 47,
+"row": 86
+},
+{
+"col": 45,
+"row": 85
+},
+{
+"col": 45,
+"row": 86
+},
+{
+"col": 46,
+"row": 85
+},
+{
+"col": 46,
+"row": 86
+},
+{
+"col": 41,
+"row": 87
+},
+{
+"col": 41,
+"row": 88
+},
+{
+"col": 40,
+"row": 88
+},
+{
+"col": 39,
+"row": 88
+},
+{
+"col": 49,
+"row": 85
+},
+{
+"col": 55,
+"row": 80
+},
+{
+"col": 58,
+"row": 79
+},
+{
+"col": 59,
+"row": 79
+},
+{
+"col": 58,
+"row": 78
+},
+{
+"col": 59,
+"row": 78
+},
+{
+"col": 60,
+"row": 78
+},
+{
+"col": 61,
+"row": 78
+},
+{
+"col": 60,
+"row": 77
+},
+{
+"col": 61,
+"row": 77
+},
+{
+"col": 62,
+"row": 77
+},
+{
+"col": 62,
+"row": 78
+},
+{
+"col": 57,
+"row": 79
+},
+{
+"col": 51,
+"row": 82
+},
+{
+"col": 60,
+"row": 84
+},
+{
+"col": 64,
+"row": 82
+},
+{
+"col": 58,
+"row": 77
+},
+{
+"col": 59,
+"row": 77
+},
+{
+"col": 58,
+"row": 76
+},
+{
+"col": 59,
+"row": 76
+},
+{
+"col": 58,
+"row": 75
+},
+{
+"col": 59,
+"row": 75
+},
+{
+"col": 60,
+"row": 75
+},
+{
+"col": 60,
+"row": 76
+},
+{
+"col": 61,
+"row": 75
+},
+{
+"col": 61,
+"row": 76
+},
+{
+"col": 62,
+"row": 75
+},
+{
+"col": 62,
+"row": 76
+},
+{
+"col": 63,
+"row": 76
+},
+{
+"col": 63,
+"row": 77
+},
+{
+"col": 64,
+"row": 76
+},
+{
+"col": 72,
+"row": 80
+},
+{
+"col": 72,
+"row": 81
+},
+{
+"col": 73,
+"row": 80
+},
+{
+"col": 73,
+"row": 81
+},
+{
+"col": 72,
+"row": 82
+},
+{
+"col": 73,
+"row": 82
+},
+{
+"col": 74,
+"row": 81
+},
+{
+"col": 74,
+"row": 82
+},
+{
+"col": 73,
+"row": 83
+},
+{
+"col": 74,
+"row": 83
+},
+{
+"col": 72,
+"row": 83
+},
+{
+"col": 66,
+"row": 100
+},
+{
+"col": 66,
+"row": 101
+},
+{
+"col": 67,
+"row": 100
+},
+{
+"col": 67,
+"row": 101
+},
+{
+"col": 67,
+"row": 99
+},
+{
+"col": 68,
+"row": 99
+},
+{
+"col": 68,
+"row": 100
+},
+{
+"col": 70,
+"row": 98
+},
+{
+"col": 70,
+"row": 99
+},
+{
+"col": 71,
+"row": 98
+},
+{
+"col": 71,
+"row": 99
+},
+{
+"col": 71,
+"row": 97
+},
+{
+"col": 72,
+"row": 97
+},
+{
+"col": 72,
+"row": 98
+},
+{
+"col": 73,
+"row": 95
+},
+{
+"col": 73,
+"row": 96
+},
+{
+"col": 74,
+"row": 95
+},
+{
+"col": 74,
+"row": 96
+},
+{
+"col": 75,
+"row": 95
+},
+{
+"col": 75,
+"row": 96
+},
+{
+"col": 75,
+"row": 94
+},
+{
+"col": 76,
+"row": 94
+},
+{
+"col": 76,
+"row": 95
+},
+{
+"col": 77,
+"row": 93
+},
+{
+"col": 77,
+"row": 94
+},
+{
+"col": 78,
+"row": 93
+},
+{
+"col": 78,
+"row": 94
+},
+{
+"col": 77,
+"row": 92
+},
+{
+"col": 78,
+"row": 92
+},
+{
+"col": 79,
+"row": 92
+},
+{
+"col": 79,
+"row": 93
+},
+{
+"col": 79,
+"row": 91
+},
+{
+"col": 80,
+"row": 91
+},
+{
+"col": 80,
+"row": 92
+},
+{
+"col": 81,
+"row": 91
+},
+{
+"col": 81,
+"row": 92
+},
+{
+"col": 81,
+"row": 89
+},
+{
+"col": 81,
+"row": 90
+},
+{
+"col": 82,
+"row": 89
+},
+{
+"col": 82,
+"row": 90
+},
+{
+"col": 82,
+"row": 88
+},
+{
+"col": 83,
+"row": 88
+},
+{
+"col": 83,
+"row": 89
+},
+{
+"col": 84,
+"row": 88
+},
+{
+"col": 84,
+"row": 89
+},
+{
+"col": 83,
+"row": 87
+},
+{
+"col": 84,
+"row": 87
+},
+{
+"col": 85,
+"row": 87
+},
+{
+"col": 85,
+"row": 88
+},
+{
+"col": 84,
+"row": 86
+},
+{
+"col": 85,
+"row": 86
+},
+{
+"col": 86,
+"row": 86
+},
+{
+"col": 86,
+"row": 87
+},
+{
+"col": 87,
+"row": 86
+},
+{
+"col": 87,
+"row": 87
+},
+{
+"col": 88,
+"row": 86
+},
+{
+"col": 88,
+"row": 87
+},
+{
+"col": 88,
+"row": 85
+},
+{
+"col": 89,
+"row": 85
+},
+{
+"col": 89,
+"row": 86
+},
+{
+"col": 90,
+"row": 85
+},
+{
+"col": 90,
+"row": 86
+},
+{
+"col": 91,
+"row": 85
+},
+{
+"col": 91,
+"row": 86
+},
+{
+"col": 90,
+"row": 84
+},
+{
+"col": 91,
+"row": 84
+},
+{
+"col": 92,
+"row": 84
+},
+{
+"col": 92,
+"row": 85
+},
+{
+"col": 93,
+"row": 84
+},
+{
+"col": 93,
+"row": 85
+},
+{
+"col": 92,
+"row": 83
+},
+{
+"col": 93,
+"row": 83
+},
+{
+"col": 94,
+"row": 83
+},
+{
+"col": 94,
+"row": 84
+},
+{
+"col": 95,
+"row": 83
+},
+{
+"col": 95,
+"row": 84
+},
+{
+"col": 89,
+"row": 87
+},
+{
+"col": 86,
+"row": 88
+},
+{
+"col": 87,
+"row": 88
+},
+{
+"col": 76,
+"row": 92
+},
+{
+"col": 76,
+"row": 93
+},
+{
+"col": 73,
+"row": 94
+},
+{
+"col": 74,
+"row": 94
+},
+{
+"col": 71,
+"row": 95
+},
+{
+"col": 71,
+"row": 96
+},
+{
+"col": 72,
+"row": 95
+},
+{
+"col": 72,
+"row": 96
+},
+{
+"col": 69,
+"row": 96
+},
+{
+"col": 69,
+"row": 97
+},
+{
+"col": 70,
+"row": 96
+},
+{
+"col": 70,
+"row": 97
+},
+{
+"col": 67,
+"row": 97
+},
+{
+"col": 67,
+"row": 98
+},
+{
+"col": 68,
+"row": 97
+},
+{
+"col": 68,
+"row": 98
+},
+{
+"col": 66,
+"row": 97
+},
+{
+"col": 66,
+"row": 98
+},
+{
+"col": 65,
+"row": 98
+},
+{
+"col": 65,
+"row": 99
+},
+{
+"col": 66,
+"row": 99
+},
+{
+"col": 64,
+"row": 99
+},
+{
+"col": 64,
+"row": 100
+},
+{
+"col": 65,
+"row": 100
+},
+{
+"col": 63,
+"row": 99
+},
+{
+"col": 63,
+"row": 100
+},
+{
+"col": 62,
+"row": 99
+},
+{
+"col": 62,
+"row": 100
+},
+{
+"col": 63,
+"row": 101
+},
+{
+"col": 64,
+"row": 101
+},
+{
+"col": 69,
+"row": 98
+},
+{
+"col": 75,
+"row": 93
+},
+{
+"col": 78,
+"row": 91
+},
+{
+"col": 82,
+"row": 91
+},
+{
+"col": 83,
+"row": 90
+},
+{
+"col": 84,
+"row": 90
+},
+{
+"col": 85,
+"row": 89
+},
+{
+"col": 86,
+"row": 89
+},
+{
+"col": 83,
+"row": 91
+},
+{
+"col": 80,
+"row": 93
+},
+{
+"col": 69,
+"row": 99
+},
+{
+"col": 65,
+"row": 101
+},
+{
+"col": 65,
+"row": 102
+},
+{
+"col": 66,
+"row": 102
+},
+{
+"col": 68,
+"row": 101
+},
+{
+"col": 69,
+"row": 100
+},
+{
+"col": 69,
+"row": 101
+},
+{
+"col": 72,
+"row": 99
+},
+{
+"col": 73,
+"row": 98
+},
+{
+"col": 73,
+"row": 99
+},
+{
+"col": 74,
+"row": 97
+},
+{
+"col": 75,
+"row": 97
+},
+{
+"col": 76,
+"row": 96
+},
+{
+"col": 77,
+"row": 95
+},
+{
+"col": 77,
+"row": 96
+},
+{
+"col": 78,
+"row": 95
+},
+{
+"col": 79,
+"row": 94
+},
+{
+"col": 79,
+"row": 95
+},
+{
+"col": 80,
+"row": 94
+},
+{
+"col": 80,
+"row": 95
+},
+{
+"col": 81,
+"row": 93
+},
+{
+"col": 82,
+"row": 92
+},
+{
+"col": 82,
+"row": 93
+},
+{
+"col": 83,
+"row": 92
+},
+{
+"col": 84,
+"row": 91
+},
+{
+"col": 84,
+"row": 92
+},
+{
+"col": 85,
+"row": 90
+},
+{
+"col": 85,
+"row": 91
+},
+{
+"col": 86,
+"row": 90
+},
+{
+"col": 87,
+"row": 89
+},
+{
+"col": 87,
+"row": 90
+},
+{
+"col": 88,
+"row": 88
+},
+{
+"col": 88,
+"row": 89
+},
+{
+"col": 89,
+"row": 88
+},
+{
+"col": 89,
+"row": 89
+},
+{
+"col": 90,
+"row": 87
+},
+{
+"col": 81,
+"row": 94
+},
+{
+"col": 73,
+"row": 97
+},
+{
+"col": 54,
+"row": 106
+},
+{
+"col": 80,
+"row": 90
+},
+{
+"col": 67,
+"row": 102
+},
+{
+"col": 70,
+"row": 100
+},
+{
+"col": 88,
+"row": 90
+},
+{
+"col": 90,
+"row": 88
+},
+{
+"col": 90,
+"row": 89
+},
+{
+"col": 86,
+"row": 91
+},
+{
+"col": 85,
+"row": 92
+},
+{
+"col": 83,
+"row": 93
+},
+{
+"col": 81,
+"row": 95
+},
+{
+"col": 82,
+"row": 94
+},
+{
+"col": 82,
+"row": 95
+},
+{
+"col": 76,
+"row": 97
+},
+{
+"col": 76,
+"row": 98
+},
+{
+"col": 77,
+"row": 97
+},
+{
+"col": 77,
+"row": 98
+},
+{
+"col": 74,
+"row": 99
+},
+{
+"col": 74,
+"row": 100
+},
+{
+"col": 75,
+"row": 99
+},
+{
+"col": 75,
+"row": 100
+},
+{
+"col": 72,
+"row": 100
+},
+{
+"col": 72,
+"row": 101
+},
+{
+"col": 73,
+"row": 100
+},
+{
+"col": 73,
+"row": 101
+},
+{
+"col": 69,
+"row": 102
+},
+{
+"col": 69,
+"row": 103
+},
+{
+"col": 70,
+"row": 102
+},
+{
+"col": 70,
+"row": 103
+},
+{
+"col": 68,
+"row": 102
+},
+{
+"col": 68,
+"row": 103
+},
+{
+"col": 66,
+"row": 104
+},
+{
+"col": 66,
+"row": 105
+},
+{
+"col": 67,
+"row": 104
+},
+{
+"col": 67,
+"row": 105
+},
+{
+"col": 65,
+"row": 105
+},
+{
+"col": 65,
+"row": 106
+},
+{
+"col": 66,
+"row": 106
+},
+{
+"col": 64,
+"row": 105
+},
+{
+"col": 64,
+"row": 106
+},
+{
+"col": 66,
+"row": 103
+},
+{
+"col": 67,
+"row": 103
+},
+{
+"col": 70,
+"row": 101
+},
+{
+"col": 71,
+"row": 101
+},
+{
+"col": 71,
+"row": 102
+},
+{
+"col": 74,
+"row": 98
+},
+{
+"col": 75,
+"row": 98
+},
+{
+"col": 78,
+"row": 96
+},
+{
+"col": 79,
+"row": 96
+},
+{
+"col": 84,
+"row": 93
+},
+{
+"col": 86,
+"row": 92
+},
+{
+"col": 87,
+"row": 91
+},
+{
+"col": 87,
+"row": 92
+},
+{
+"col": 89,
+"row": 90
+},
+{
+"col": 92,
+"row": 87
+},
+{
+"col": 92,
+"row": 88
+},
+{
+"col": 93,
+"row": 87
+},
+{
+"col": 93,
+"row": 88
+},
+{
+"col": 93,
+"row": 86
+},
+{
+"col": 94,
+"row": 86
+},
+{
+"col": 94,
+"row": 87
+},
+{
+"col": 94,
+"row": 85
+},
+{
+"col": 95,
+"row": 85
+},
+{
+"col": 95,
+"row": 86
+},
+{
+"col": 96,
+"row": 85
+},
+{
+"col": 96,
+"row": 86
+},
+{
+"col": 96,
+"row": 84
+},
+{
+"col": 97,
+"row": 84
+},
+{
+"col": 97,
+"row": 85
+},
+{
+"col": 95,
+"row": 87
+},
+{
+"col": 91,
+"row": 88
+},
+{
+"col": 91,
+"row": 89
+},
+{
+"col": 90,
+"row": 90
+},
+{
+"col": 88,
+"row": 91
+}
+]
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "POLICIER",
+"depths": [
+{
+"a": 92,
+"b": 100
+},
+{
+"y": 1792,
+"a": 31,
+"b": 100
+}
+],
+"uid": "O_POLICIER",
+"id": 3,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1234,
+"y": 596,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+],
+"labels": [
+{
+"name": "DOOR",
+"id": 1,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1038,
+"y": 553,
+"width": 243,
+"height": 664,
+"title": {
+"en": "entrer"
+}
+},
+{
+"name": "PATRICK",
+"id": 4,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1359,
+"y": 605,
+"width": 400,
+"height": 846,
+"title": {
+"en": "parler avec patrick"
+}
+}
+]
+},
+{
+"sid": 21,
+"uid": "S_CUISINE",
+"content": {
+"light_ambient": -1,
+"light_blur": -1,
+"zoom": 45,
+"nextID": 26
+},
+"layers": {
+"BACK": {
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100,
+"image": {
+"aid": "c00c7e2d415e214c"
+},
+"texture": {
+"width": 2390,
+"height": 1792,
+"rects": [
+{
+"w": 2390,
+"h": 1792
+}
+],
+"textures": [
+{
+"aid": "1b4d7228e64858a3"
+}
+]
+}
+},
+"MA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"MD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FA": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FB": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FC": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+},
+"FD": {
+"speed_x": 100,
+"speed_y": 100,
+"parallax": 100,
+"opacity_min": 100,
+"opacity_max": 100,
+"opacity_speed": 100
+}
+},
+"instances": [
+{
+"name": "CHARLE",
+"uid": "O_CHARLE",
+"id": 1,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1799,
+"y": 1198,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"depths": [
+{
+"a": 134,
+"b": 100
+},
+{
+"y": 1792,
+"a": 100,
+"b": 100
+}
+]
+},
+{
+"name": "TIMOTE",
+"depths": [
+{
+"a": 90,
+"b": 100
+},
+{
+"y": 1792,
+"a": 100,
+"b": 100
+}
+],
+"uid": "O_TIMOTE",
+"id": 3,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 621,
+"y": 1124,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "XAVIER",
+"depths": [
+{
+"a": 102,
+"b": 100
+},
+{
+"y": 1792,
+"a": 42,
+"b": 100
+}
+],
+"uid": "O_XAVIER",
+"id": 4,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1811,
+"y": 325,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "POLICIER",
+"depths": [
+{
+"a": 114,
+"b": 100
+},
+{
+"y": 1792,
+"a": 130,
+"b": 100
+}
+],
+"uid": "O_POLICIER",
+"id": 5,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 688,
+"y": 529,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "HERO",
+"depths": [
+{
+"a": 100,
+"b": 100
+},
+{
+"y": 1792,
+"a": 100,
+"b": 100
+}
+],
+"uid": "O_HERO",
+"id": 24,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1095,
+"y": 254,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+},
+{
+"name": "MARK",
+"depths": [
+{
+"a": 56,
+"b": 100
+},
+{
+"y": 1792,
+"a": 65,
+"b": 100
+}
+],
+"uid": "O_MARK",
+"id": 25,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": -58,
+"y": 472,
+"parallax": 100,
+"opacity": 100,
+"light_ambient": 255,
+"light_diffuse": 16777215,
+"light_angle": 30,
+"light_dist": -1,
+"grids": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+],
+"paths": [
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{}
+]
+}
+],
+"labels": [
+{
+"name": "AMI",
+"id": 11,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 2015,
+"y": 460,
+"width": 393,
+"height": 1065,
+"title": {
+"en": "XAVIER"
+}
+},
+{
+"name": "MARI",
+"id": 12,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": -21,
+"y": 411,
+"width": 455,
+"height": 1227,
+"title": {
+"en": "mark"
+}
+},
+{
+"name": "PATRON",
+"id": 13,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1621,
+"y": 647,
+"width": 345,
+"height": 1191,
+"title": {
+"en": "charle"
+}
+},
+{
+"name": "FRERE",
+"id": 14,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 449,
+"y": 642,
+"width": 342,
+"height": 1090,
+"title": {
+"en": "timoté"
+}
+},
+{
+"name": "POLICE",
+"id": 15,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1002,
+"y": 658,
+"width": 463,
+"height": 1273,
+"title": {
+"en": "patrick"
+}
+}
+],
+"shots": [
+{
+"name": "MARI_SHOT",
+"id": 19,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 234,
+"y": 674,
+"width": 570,
+"height": 100
+},
+{
+"name": "FRERE_SHOT",
+"id": 20,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 625,
+"y": 875,
+"width": 455,
+"height": 100
+},
+{
+"name": "PATRICK2_SHOT",
+"id": 21,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1242,
+"y": 898,
+"width": 660,
+"height": 100
+},
+{
+"name": "PATRON_SHOT",
+"id": 22,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 1765,
+"y": 979,
+"width": 651,
+"height": 100
+},
+{
+"name": "AMI_SHOT",
+"id": 23,
+"tags": [
+"",
+"",
+"",
+""
+],
+"x": 2177,
+"y": 647,
+"width": 662,
+"height": 100
+}
+]
+}
+],
+"objects": [
+{
+"sid": 4,
+"uid": "O_HERO",
+"content": {
+"bbox": true,
+"width": 120,
+"height": 100,
+"x": 45,
+"y": 94,
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "f5bb06150396a3de"
+},
+"lo": {
+"aid": "99f10b64b91da488"
+}
+},
+"x": 11,
+"y": 20,
+"w": 103,
+"h": 79
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 103,
+"h": 79
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "77891e866de3775a"
+},
+"texture": {
+"aid": "b6e18e14fc153083"
+}
+}
+]
+}
+},
+{
+"sid": 16,
+"uid": "O_FLUOR",
+"content": {
+"bbox": true,
+"width": 1024,
+"height": 1536,
+"x": 509,
+"y": 1174
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "e661b5a240f1f024"
+},
+"lo": {
+"aid": "992697f1d05887fa"
+}
+},
+"y": 49,
+"w": 1024,
+"h": 1478
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 1024,
+"h": 1478
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "0efdb1f38897b787"
+},
+"texture": {
+"aid": "1fd290e6568788a0"
+}
+}
+]
+}
+},
+{
+"sid": 18,
+"uid": "O_FLECHE_SALON",
+"content": {
+"bbox": true,
+"width": 24,
+"height": 24
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "4da2532ed45c97c2"
+}
+},
+"x": 2,
+"y": 2,
+"w": 20,
+"h": 20
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 20,
+"h": 20
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "4e141b13b14a7614"
+},
+"texture": {
+"aid": "b47d5c934d0bd321"
+}
+}
+]
+}
+},
+{
+"sid": 19,
+"uid": "O_POLICIER",
+"content": {
+"bbox": true,
+"width": 896,
+"height": 1195,
+"color": "Blue",
+"title": {
+"en": "Patrick"
+},
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "f0bd44abc683b086"
+},
+"lo": {
+"aid": "31071a67e7b3af07"
+}
+},
+"w": 896,
+"h": 1180
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": 1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "7d5d88b765f5483b"
+},
+"lo": {
+"aid": "f4f6222166cc1340"
+}
+},
+"x": 272,
+"y": 146,
+"w": 358,
+"h": 1037
+},
+{
+"image": {
+"hi": {
+"aid": "059e1052b92177e4"
+},
+"lo": {
+"aid": "9e1cddee31f613ad"
+}
+},
+"w": 896,
+"h": 1180
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": 6
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 896,
+"h": 1180
+},
+{
+"index": 1,
+"index2": -1,
+"x": 896,
+"w": 358,
+"h": 1037
+},
+{
+"index": 2
+}
+],
+"packs": [
+{
+"count": 3,
+"collider": {
+"aid": "890c6c8e32fe788a"
+},
+"texture": {
+"aid": "bf4f58d2225f546a"
+}
+}
+]
+}
+},
+{
+"sid": 23,
+"uid": "O_CHARLE",
+"content": {
+"bbox": true,
+"width": 959,
+"height": 1280,
+"title": {
+"en": "charle"
+},
+"x": 505,
+"y": 567,
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "2e102c573adc8fe3"
+},
+"lo": {
+"aid": "16225061100fa312"
+}
+},
+"x": 345,
+"w": 614,
+"h": 1225
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 614,
+"h": 1225
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "aff573d7c46909aa"
+},
+"texture": {
+"aid": "759e14923aa19ad1"
+}
+}
+]
+}
+},
+{
+"sid": 24,
+"uid": "O_MARK",
+"content": {
+"bbox": true,
+"width": 1002,
+"height": 2043,
+"title": {
+"en": "mark"
+},
+"x": 8,
+"y": 13,
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "2296b4ee8ddbfa23"
+},
+"lo": {
+"aid": "09a5c0af8034c0a6"
+}
+},
+"x": 106,
+"w": 896,
+"h": 2000
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 896,
+"h": 2000
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "9fea1f06a8336106"
+},
+"texture": {
+"aid": "a183f1f10d4eafdf"
+}
+}
+]
+}
+},
+{
+"sid": 25,
+"uid": "O_TIMOTE",
+"content": {
+"bbox": true,
+"width": 959,
+"height": 1280,
+"title": {
+"en": "timoté"
+},
+"x": 458,
+"y": 582,
+"choice": "Default",
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "aded2cd0364e3a09"
+},
+"lo": {
+"aid": "ca65adedfeaa8f61"
+}
+},
+"x": 272,
+"y": 133,
+"w": 370,
+"h": 1127
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index2": -1,
+"w": 370,
+"h": 1127
+}
+],
+"packs": [
+{
+"count": 1,
+"collider": {
+"aid": "dd8a3b0d62e1c0de"
+},
+"texture": {
+"aid": "520a04916861cba4"
+}
+}
+]
+}
+},
+{
+"sid": 26,
+"uid": "O_XAVIER",
+"content": {
+"bbox": true,
+"width": 959,
+"height": 1280,
+"title": {
+"en": "xavier"
+},
+"x": 11,
+"y": 2,
+"talk": "Movie"
+},
+"icons": [
+{},
+{},
+{},
+{}
+],
+"anims": [
+{
+"name": "STOP",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "224eef7e976def54"
+},
+"lo": {
+"aid": "029ea51014b81848"
+}
+},
+"x": 238,
+"y": 190,
+"w": 382,
+"h": 1090
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "WALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT"
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+},
+{
+"name": "TALK",
+"fps": 6,
+"action": -1,
+"loop_range_max": -1,
+"dirs": [
+{
+"name": "LEFT"
+},
+{
+"name": "RIGHT",
+"frames": [
+{
+"image": {
+"hi": {
+"aid": "09dccf95c7c7da43"
+},
+"lo": {
+"aid": "e781ca9f13231c68"
+}
+},
+"w": 959,
+"h": 1280
+},
+{
+"image": {
+"hi": {
+"aid": "95fbbbd278683c37"
+},
+"lo": {
+"aid": "a62c4b70684a7e8e"
+}
+},
+"w": 959,
+"h": 1280
+},
+{
+"image": {
+"hi": {
+"aid": "c7f894b2a9a7503e"
+},
+"lo": {
+"aid": "0f41697027f266d2"
+}
+},
+"w": 959,
+"h": 1280
+}
+]
+},
+{
+"name": "FRONT"
+},
+{
+"name": "BACK"
+},
+{
+"name": "FL"
+},
+{
+"name": "FR"
+},
+{
+"name": "BL"
+},
+{
+"name": "BR"
+}
+],
+"loop_count": -1
+}
+],
+"packset": {
+"frames": [
+{
+"index": 1,
+"index2": -1,
+"w": 959,
+"h": 1280
+},
+{
+"index": 2,
+"index2": -1,
+"x": 959,
+"w": 959,
+"h": 1280
+},
+{
+"index": 3,
+"index2": -1,
+"x": 959,
+"y": 1280,
+"w": 1280,
+"h": 959,
+"rotated": true
+},
+{
+"index2": -1,
+"x": 1918,
+"w": 382,
+"h": 1090
+}
+],
+"packs": [
+{
+"count": 4,
+"collider": {
+"aid": "4311143108d7871a"
+},
+"texture": {
+"aid": "92fa91aa0cc62058"
+}
+}
+]
+}
+}
+],
+"players": [
+{
+"sid": 5,
+"uid": "P_HERO",
+"content": {
+"scroll_smooth": 50,
+"zoom_smooth": 50,
+"path_color": -1,
+"object": "O_HERO",
+"scene": "S_EXTE"
+},
+"icons": [
+{
+"image": {
+"aid": "ccd48f195ea294ab"
+},
+"texture": {
+"aid": "441816aba744accc"
+}
+},
+{},
+{},
+{}
+]
+}
+],
+"images": {
+"APP_ANDROID": {
+"image": {
+"aid": "52fe82e6d0f3c1b2"
+},
+"texture": {
+"aid": "824f87e142f89cb3"
+}
+},
+"APP_IOS": {
+"image": {
+"aid": "911fe16cd4aeed7a"
+},
+"texture": {
+"aid": "2383d9cf5cadf3cf"
+}
+},
+"APP_WINDOWS": {
+"image": {
+"aid": "753d2d37deaf044b"
+},
+"texture": {
+"aid": "0c9a81ba7527abfd"
+}
+},
+"DIALOG_COMICS_TALK": {
+"image": {
+"aid": "4a5c03ec1a9f0927"
+},
+"texture": {
+"aid": "508a1b0876a05ead"
+}
+},
+"DIALOG_VN_CHOICE": {
+"image": {
+"aid": "6080099332bf6296"
+},
+"texture": {
+"aid": "14863806ca7cfcd6"
+}
+},
+"CURSOR": {
+"image": {
+"aid": "427493b106644408"
+},
+"texture": {
+"aid": "7608176c0ff9afb7"
+}
+},
+"LAYOUT_AUTOSAVE": {
+"image": {
+"aid": "611b194c62519fe5"
+},
+"texture": {
+"aid": "31688b6d98d2e8a4"
+}
+},
+"LAYOUT_BAG": {
+"image": {
+"aid": "8a58fa091783963c"
+},
+"texture": {
+"aid": "f479cc24cbcf5e17"
+}
+},
+"LAYOUT_MAGNIFY": {
+"image": {
+"aid": "793fa2a5d5363455"
+},
+"texture": {
+"aid": "dbd7bc5c8957ca6a"
+}
+},
+"LAYOUT_MENU": {
+"image": {
+"aid": "40a54bdda0e16016"
+},
+"texture": {
+"aid": "e1320906bd727e3b"
+}
+},
+"LAYOUT_OBJECT": {
+"image": {
+"aid": "48ecf515109e0836"
+},
+"texture": {
+"aid": "8b5c1256b9291ee7"
+}
+},
+"LAYOUT_OBJECT_PREV": {
+"image": {
+"aid": "0717f2ca5248ff37"
+},
+"texture": {
+"aid": "b50281d7cc6cf189"
+}
+},
+"LAYOUT_OBJECT_NEXT": {
+"image": {
+"aid": "bdd7e42a6bf2ea27"
+},
+"texture": {
+"aid": "656504986fe38f1c"
+}
+},
+"LAYOUT_PLAYER": {
+"image": {
+"aid": "928bc79df105c0d2"
+},
+"texture": {
+"aid": "984c9931bea805b8"
+}
+},
+"LAYOUT_SHUTUP": {
+"image": {
+"aid": "2892f5a2701a488e"
+},
+"texture": {
+"aid": "f1352c1912244128"
+}
+},
+"MENU": {
+"image": {
+"aid": "7f3ae0462a3801c1"
+},
+"texture": {
+"aid": "250a1fce528d7a32"
+}
+}
+},
+"dialogs": [
+{
+"sid": 10,
+"uid": "D_SMILEY",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 1,
+"choice": true,
+"text": {
+"en": "t'as besoin de lunettes? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+]
+},
+"nextID": 2
+}
+},
+{
+"sid": 11,
+"uid": "D_PIED",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 1,
+"choice": true,
+"text": {
+"en": "il manque une chaussure a la victime ... elle s'est surment debattu? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+]
+},
+"nextID": 2
+}
+},
+{
+"sid": 20,
+"uid": "D_PATRICK",
+"content": {
+"sentence": {
+"sentences": [
+{
+"id": 8,
+"sentences": [
+{
+"id": 10,
+"sentences": [
+{
+"id": 11,
+"choice": true,
+"text": {
+"en": "Il a laissé des traces ?"
+},
+"sentences": [
+{
+"id": 13,
+"text": {
+"en": "Rien de flagrant. Richard est trop malin pour ça."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"goto": 15,
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 12,
+"choice": true,
+"sentences": [
+{
+"id": 14,
+"text": {
+"en": "La mise en scène, c'est tout lui, toujours le même mode opératoire."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"goto": 15,
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "Pourquoi est-ce que ce serait lui ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "C'est encore une signature de Richard le Rouge. Ce type est un vrai psychopathe."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "Ah, vous voilà enfin Inspecteur. C'est pas beau à voir."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 15,
+"sentences": [
+{
+"id": 16,
+"sentences": [
+{
+"id": 18,
+"sentences": [
+{
+"id": 20,
+"choice": true,
+"sentences": [
+{
+"id": 22,
+"text": {
+"en": "Parfait. Mais faites attention."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "Je m'en occupe."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 21,
+"choice": true,
+"sentences": [
+{
+"id": 23,
+"text": {
+"en": "Comme des bêtes en cage. Restez sur vos gardes.\r\nNe vous plantez pas, Inspecteur. On n'a pas le droit à l'erreur sur ce coup-là.\r\nAllez-y, ils vous attendent dans la maison."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "Ils ont l'air nerveux ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "J'ai quatre suspects à l'intérieur. Ils sont gardés dans la cuisine.\r\nLe tueur est forcément l'un d'entre eux. J'en mettrais ma main à couper."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "On doit trouver tous les indices, et surtout l'arme du crime. Sinon il pourras encore s'en tiré, \r\nc'est surement notre dernière chance"
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "Inspecteur, examinez bien chaque recoin de la scène de crime."
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+"nextID": 24
+}
+},
+{
+"sid": 27,
+"uid": "D_XAVIER",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 12,
+"text": {
+"en": "Je m'appelle Xavier. Un ami de longue date. Je passais pour le dîner, mais la mort s'est invitée à table avant moi.\r\n C'est regrettable."
+},
+"sentences": [
+{
+"id": 13,
+"choice": true,
+"text": {
+"en": "Votre présence ici semble trop opportune."
+},
+"goto": 16,
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 14,
+"choice": true,
+"text": {
+"en": "Vous parlez d'elle avec une étrange distance."
+},
+"goto": 17,
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 15,
+"choice": true,
+"text": {
+"en": "À votre avis, qui parmi eux a craqué ?"
+},
+"goto": 18,
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"speaker": "O_XAVIER",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+},
+{
+"id": 16,
+"sentences": [
+{
+"id": 19,
+"choice": true,
+"sentences": [
+{
+"id": 41,
+"sentences": [
+{
+"id": 50,
+"choice": true,
+"text": {
+"en": "Regardez moi en face. L'arme a été trouvée. Quelque chose a dire ? \r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 28
+},
+{
+"id": 51,
+"choice": true,
+"text": {
+"en": "Vous tremblez. La panique monte ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 34
+},
+{
+"id": 52,
+"choice": true,
+"text": {
+"en": "Pourquoi je n'arrive pas a vous croire ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 37
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Ah... très perspicace inspecteur, nous allions commander à manger, bien sûr."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "vous étiez invité a un diner mais rien n'est préparé."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 20,
+"choice": true,
+"sentences": [
+{
+"id": 42,
+"sentences": [
+{
+"id": 53,
+"choice": true,
+"text": {
+"en": "la fenêtre mène a la chambre."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 30
+},
+{
+"id": 54,
+"choice": true,
+"text": {
+"en": "C'est un mensonge de plus."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 33
+},
+{
+"id": 55,
+"choice": true,
+"text": {
+"en": "Vous espionniez la victime ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 38
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "il fait chaud, un peu d'air frais n'a jamais tué l'inspecteur"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "J'ai vu que la fenêtre était ouverte. Vous n'avez aucune information dessus ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 21,
+"choice": true,
+"sentences": [
+{
+"id": 43,
+"sentences": [
+{
+"id": 56,
+"choice": true,
+"text": {
+"en": "Ou alors vous vouliez qu'elle meure.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 36
+},
+{
+"id": 77,
+"choice": true,
+"text": {
+"en": "C'est l'explication la plus faible que j'ai entendue.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 35
+},
+{
+"id": 58,
+"choice": true,
+"text": {
+"en": "Vous attendiez que quelqu'un d'autre le fasse ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"mutual_show": "57",
+"goto": 39
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Le choc paralyse, Inspecteur. Tout le monde n'est pas un héros."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Pourquoi n'avez-vous pas appelé les secours ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "La coïncidence est le refuge des enquêteurs paresseux, Inspecteur. \r\nC'était mon amie, elle m'a invitée, c'est tout."
+},
+"speaker": "O_XAVIER",
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+},
+{
+"id": 17,
+"sentences": [
+{
+"id": 22,
+"choice": true,
+"sentences": [
+{
+"id": 44,
+"sentences": [
+{
+"id": 59,
+"choice": true,
+"text": {
+"en": "Elle vous considérait comme un frère."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 36
+},
+{
+"id": 60,
+"choice": true,
+"text": {
+"en": "Une relation à sens unique, donc.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 29
+},
+{
+"id": 61,
+"choice": true,
+"text": {
+"en": "Vous l'idolâtriez.\" \r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 37
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Les mots sont parfois inutiles entre deux âmes sœurs."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Était-elle au courant de ce que vous éprouviez ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 23,
+"choice": true,
+"sentences": [
+{
+"id": 45,
+"sentences": [
+{
+"id": 62,
+"choice": true,
+"text": {
+"en": "C'est du fétichisme, Xavier."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 30
+},
+{
+"id": 63,
+"choice": true,
+"text": {
+"en": "Où les avez-vous prises ? Sur son cadavre ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 34
+},
+{
+"id": 64,
+"choice": true,
+"text": {
+"en": "Cela prouve votre obsession.\" \r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 29
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Un souvenir, un fragment d'éternité. C'est sentimental."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Un ami ne garde pas des mèches de cheveux dans son portefeuille"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 24,
+"choice": true,
+"sentences": [
+{
+"id": 46,
+"sentences": [
+{
+"id": 65,
+"choice": true,
+"text": {
+"en": "Ce 'quelqu'un', c'était son mari ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 31
+},
+{
+"id": 66,
+"choice": true,
+"text": {
+"en": "Elle avait peur de vous."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 39
+},
+{
+"id": 67,
+"choice": true,
+"text": {
+"en": "C'est pour ça que vous l'avez supprimée ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 38
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Elle était influençable. Quelqu'un l'empoisonnait contre moi."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Elle comptait vous évincer de sa vie, n'est-ce pas ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "La mort impose le respect et la retenue. Ma douleur ne vous regarde pas."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+},
+{
+"id": 18,
+"sentences": [
+{
+"id": 25,
+"choice": true,
+"sentences": [
+{
+"id": 47,
+"sentences": [
+{
+"id": 68,
+"choice": true,
+"text": {
+"en": "Il l'aimait, lui."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 31
+},
+{
+"id": 69,
+"choice": true,
+"text": {
+"en": "Vous voulez sa place, n'est-ce pas ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 36
+},
+{
+"id": 70,
+"choice": true,
+"text": {
+"en": "Vous l'accusez sans preuves.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 37
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Il n'est pas à la hauteur. Sa violence est à peine contenue."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Mark, le mari, semble être votre cible favorite."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 26,
+"choice": true,
+"sentences": [
+{
+"id": 48,
+"sentences": [
+{
+"id": 71,
+"choice": true,
+"text": {
+"en": "Il l'adorait.\" \r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 32
+},
+{
+"id": 72,
+"choice": true,
+"text": {
+"en": "C'est vous qui l'avez poussé à bout ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 33
+},
+{
+"id": 73,
+"choice": true,
+"text": {
+"en": "Vous vous servez de lui comme bouclier."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 32
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Timothée est une bombe à retardement. Il ne contrôle rien le pauvre."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Timothée est fragile, vous profitez de sa faiblesse pour l'accuser"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 27,
+"choice": true,
+"sentences": [
+{
+"id": 49,
+"sentences": [
+{
+"id": 74,
+"choice": true,
+"text": {
+"en": "Le jeu s'arrête maintenant.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 35
+},
+{
+"id": 75,
+"choice": true,
+"text": {
+"en": "Qui est Richard le Rouge ?\r\n\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 39
+},
+{
+"id": 76,
+"choice": true,
+"text": {
+"en": "Vous vous croyez intouchable."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 36
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Je ne joue pas, Inspecteur. Je survit à votre incompétence."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Vous jouez au plus malin avec moi, Xavier."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"speaker": "O_XAVIER",
+"text": {
+"en": "Cette maison est un nid de secrets. Observez-les... la vérité est souvent sous nos yeux."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK"
+},
+{
+"id": 28,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Vous êtes tenace, Inspecteur. Oui, je l'ai libérée. Elle était une œuvre d'art gaspillée entre les mains de ces idiots. Je l'ai rendue éternelle."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 29,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Je connaissais le parfum de sa peau mieux que son propre mari. Si c'est un crime d'aimer la perfection, alors arrêtez moi."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 30,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Chaque nuit, je la regardais par la fenêtre. Elle était si paisible. Maintenant, elle le sera pour toujours. C'est poétique, non ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 31,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Regardez Mark. Sa douleur est une façade. Un mari jaloux fait toujours le meilleur coupable. Pourquoi chercher plus loin ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 32,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Le pauvre frère... ses crises de nerfs sont incontrôlables. Il a dû oublier qu'il tenait l'arme. C'est triste."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 33,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Vos preuves sont des châteaux de sable, Inspecteur. Je vais rentrer chez moi, et vous resterez ici avec vos doutes."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 34,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Vous essayez de me piéger ? C'est pathétique. Je... je n'ai plus rien à vous dire. Parlez à mon avocat."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 35,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Le silence est le meilleur avocat des innocents... et des génies. Faites votre choix, Inspecteur. Je ne vous aiderai plus."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 36,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Vous cherchez un monstre alors que vous avez un homme brisé devant vous. Votre incompétence est la seule chose qui soit criminelle ici."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 37,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Le destin est parfois cruel, Inspecteur. Certains secrets meurent avec les gens. Ne perdez pas votre temps avec moi."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 38,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Je n'étais qu'un invité. Le reste n'est que le fruit de votre imagination fertile. Bonne chance pour le procès."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+},
+{
+"id": 39,
+"speaker": "O_XAVIER",
+"text": {
+"en": "Richard le Rouge... un nom ridicule pour un homme si méticuleux, vous ne trouvez pas ? Enfin, peu importe. J'ai terminé avec vos questions."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true,
+"anim": "TALK"
+}
+]
+},
+"nextID": 78
+}
+},
+{
+"sid": 28,
+"uid": "D_CHARLE",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 1,
+"text": {
+"en": "Je suppose que vous allez me faire perdre mon temps\r\nEssayez au moins de poser des question intéressantes."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 2,
+"choice": true,
+"text": {
+"en": "Vous semblez très sûr de vous pour quelqu’un lié à une victime de meurtre."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 9
+},
+{
+"id": 3,
+"choice": true,
+"text": {
+"en": "Commençons simplement. Quelle était votre relation avec la victime ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 10
+},
+{
+"id": 4,
+"choice": true,
+"text": {
+"en": "Vous avez déjà réfléchi à ce que vos employés disent de vous après votre départ ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 12
+}
+],
+"speaker": "CHARLE",
+"anim": "TALK"
+},
+{
+"id": 9,
+"sentences": [
+{
+"id": 13,
+"choice": true,
+"text": {
+"en": "Juste une employée ? Rien de plus ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 22
+},
+{
+"id": 14,
+"choice": true,
+"text": {
+"en": "Vous esquivez la question."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 22
+},
+{
+"id": 15,
+"choice": true,
+"text": {
+"en": "Vous ne semblez pas particulièrement affecté."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 23
+}
+],
+"text": {
+"en": "Lié ? Oui, elle travaillait pour moi.\r\nC’est généralement comme ça que fonctionne une entreprise.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK"
+},
+{
+"id": 10,
+"sentences": [
+{
+"id": 16,
+"choice": true,
+"text": {
+"en": "Et en dehors du travail ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 25
+},
+{
+"id": 17,
+"choice": true,
+"text": {
+"en": "Quelqu’un d’autre était proche d’elle dans l’entreprise ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 26
+},
+{
+"id": 18,
+"choice": true,
+"text": {
+"en": "Vous choisissez vos mots avec soin."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 26
+}
+],
+"text": {
+"en": "Enfin une question digne de ce nom. C’était une excellente employée.\r\nEfficace. Discrète. Remplaçable… mais compétente."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK"
+},
+{
+"id": 12,
+"sentences": [
+{
+"id": 30,
+"choice": true,
+"text": {
+"en": "Certains jugements peuvent devenir dangereux dans votre cas."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 33
+},
+{
+"id": 31,
+"choice": true,
+"text": {
+"en": "vous semblez être habitué à dépasser les limites."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 35
+},
+{
+"id": 32,
+"choice": true,
+"text": {
+"en": "Vous avez l’habitude de profiter de votre position ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 35
+}
+],
+"text": {
+"en": "Ce qu’ils pensent n’a aucune importance.\r\nIls sont payés pour travailler. Pas pour juger.\r\nJe ne suis pas sûr de la pertinance de la question mais bon. \r\nje ne suis pas \"enquêteur\"."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK"
+},
+{
+"id": 22,
+"text": {
+"en": "Très bien. Elle n’était pas seulement une employée.\r\nNous avions une relation secrète.\r\nMais je doute que ce soit le scandale que vous espérez."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 23,
+"text": {
+"en": "Je ne mélange pas émotions et travail. Essayez un jour.\r\nÇa ne vous ferait pas de mal."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 25,
+"text": {
+"en": "Vous êtes plus perspicace que vous en avez l’air. Oui.\r\nNous avions une relation.Et non, cela ne regarde personne."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 26,
+"text": {
+"en": "Je ne vois pas en quoi cela est pertinent. vous attendrez l'arrivée de mon avocat pour vos bêtises"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 33,
+"text": {
+"en": "Si vous avez quelque chose à dire, dites-le clairement ou fermez-la."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 35,
+"text": {
+"en": "Vous n'avez en aucun cas le droit de me parler de la sorte. \r\nje ne répondrai plus à la moindre de vos questions futiles sans mon avocat"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_CHARLE",
+"anim": "TALK",
+"exit": true
+}
+]
+},
+"nextID": 36
+}
+},
+{
+"sid": 29,
+"uid": "D_MARK",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 2,
+"text": {
+"en": "Vous avez bientôt fini d'occuper ma maison ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 3,
+"choice": true,
+"text": {
+"en": "Votre femme est morte, Monsieur. N'avez vous donc aucune empathie ou douleur?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 6
+},
+{
+"id": 4,
+"choice": true,
+"text": {
+"en": "nous faisons notre travail pour trouver le coupable, et cela prendra le temps qu'il faudra."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 16
+},
+{
+"id": 5,
+"choice": true,
+"text": {
+"en": "Vous semblez plus préoccupé par votre confort que par la pertede votre épouse. C'est une réaction intéressante."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 20
+}
+],
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 6,
+"sentences": [
+{
+"id": 7,
+"choice": true,
+"text": {
+"en": "Une entente ? C'est un mot bien poli pour dire que vous ne vousaimiez plus. C'est également pour cela que votre femme avait une liaison"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 10
+},
+{
+"id": 8,
+"choice": true,
+"text": {
+"en": "Les détails de cette entente m'intéressent. Était-elle assez libre pour que l'un d'entre vous ait une raison de vouloir la rupture... définitive ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 12
+},
+{
+"id": 9,
+"choice": true,
+"text": {
+"en": "Je comprends. Les mariages sont complexes. Mais une entente peut aussi créer des frustrations. Qui d'autre était au courant de cet arrangement ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 14
+}
+],
+"text": {
+"en": "Le chagrin est une chose intime, Inspecteur. \r\nJe ne savais pas qu'il fallait pleurer sur commande pour paraître innocent à vos yeux.\r\nMa femme et moi avions comme une entente."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 10,
+"sentences": [
+{
+"id": 11,
+"choice": true,
+"text": {
+"en": "si tout ce que vous dites est vrai, vous n’avez rien à craindre. Mais si ça ne l’est pas,votre statut ne vous protégera pas bien longtemps."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true
+}
+],
+"text": {
+"en": "Vous simplifiez beaucoup de choses, Inspecteur.Oui, ma femme avait une liaison. Et non, ce n’était pas un problème.\r\nVous voyez ça comme une preuve de rupture ?\r\nmoi j’y voyais une solution. \r\nElle obtenait ce dont elle avait besoin ailleurs,et moi, je conservais la paix ici.\r\nCe qui est fascinant, Inspecteur, c’est que vous associez immédiatement infidélité et meurtre\r\nSi vous cherchez un mobile, vous devriez peut-être vous demanderqui, dans cette histoire, refusait cet arrangement.\r\nParce que contrairement à moi, tout le monde n’était pas aussi accommodant."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 12,
+"sentences": [
+{
+"id": 13,
+"choice": true,
+"text": {
+"en": "Je vais vérifier qui, dans votre entourage, avait besoin de plus que ce que votre arrangement permettait.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true
+}
+],
+"text": {
+"en": "Vous choisissez vos mots avec soin, Inspecteur… j’apprécie.\r\nOui, nous étions libres. Plus que la plupart des couples, en réalité.\r\nChacun savait où il se situait. \r\nOn était bien loin de la séparation, au contraire.\r\nSi vous cherchez quelqu’un avec une raison de perdre le contrôle, vous devriez peut-être regarder du côté de quelqu’un pour qui cette liberté n’existait pas.\r\nQuelqu’un de plus dépendant."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 14,
+"sentences": [
+{
+"id": 15,
+"choice": true,
+"text": {
+"en": "Merci pour votre coopération, Monsieur."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true
+}
+],
+"text": {
+"en": "Très peu de monde. \r\nOfficiellement, nous étions un couple tout à fait ordinaire.\r\nça fait moins de questions. Mais certaines personnes finissenttoujours par comprendre.  \r\nSon frère, par exemple.\r\nIl n’a jamais posé de questions directement, mais il avait parfaitement compris.\r\nEt contrairement à moi… il n’a jamais vraiment accepté.\r\nIl était très protecteur.\r\nOu juste dérangé."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 16,
+"sentences": [
+{
+"id": 22,
+"choice": true,
+"text": {
+"en": "Si vous n'avez rien à vous reprocher, cette procédure ne devraitpas vous inquiéter. Parlons plutôt de votre emploi du temps de ce matin."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 17
+},
+{
+"id": 23,
+"choice": true,
+"text": {
+"en": "Ce n'est pas personnel. Plus vite vous répondrez avec précision, plus vite nous pourrons tous passer à autre chose."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 18
+},
+{
+"id": 24,
+"choice": true,
+"text": {
+"en": "Votre nervosité suggère que ce \"temps\" vous pose un problème particulier. Quelque chose de prévu que nous devrions savoir ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 19
+}
+],
+"text": {
+"en": "Ah, je vois. Je ne suis qu'un dossier de plus sur votre bureau,c'est ça ? \r\n\"Le temps qu'il faudra\"... C'est facile à dire quand ce n'est pas votre vie qui est à l'arrêt !\r\nVous cherchez un coupable, ou vous cherchez juste à clore l'affaire rapidement en me mettant la pression ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 17,
+"sentences": [
+{
+"id": 25,
+"choice": true,
+"sentences": [
+{
+"id": 27,
+"text": {
+"en": "Je ne suis pas le dernier a l'avoir vu ma femme avait pour habitude d'aller voir ailleur lorsque je travaillais."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "Donc vous êtes le dernier à l’avoir vue… et le premier à l’avoir trouvée. C’est une position délicate."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "Évidemment. On y vient. ce matin, j’étais au travail.\r\nJe suis rentré vers 11h. C’est à ce moment-là que je l’ai trouvée.\r\nJe suppose que vous avez déjà vu le rapport. \r\nAprès ça, les heures sont devenues un peu floues.\r\nPuis les invités sont arrivés et dans la confusion je leur ai ouvert.\r\nDonc non je ne sait pas ce qui s’est passé avant mon retour. \r\nMais je doute que ça vous empêche de construire votre théorie."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 18,
+"sentences": [
+{
+"id": 28,
+"choice": true,
+"text": {
+"en": "Bien, votre travail confirme, merci pour votre coopération."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true
+}
+],
+"text": {
+"en": "Très bien.ce matin, j’étais au travail. \r\nJe suis rentré vers 11h, c’est à ce moment-là que je l’ai trouvée. \r\nJe suis resté sur place jusqu’à l’arrivée de la police.\r\nJe n’ai rien touché. Rien déplacé. Et je n’ai vu personne en entrant.\r\nVoilà. Précis. Direct. Comme vous le souhaitiez."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 19,
+"sentences": [
+{
+"id": 29,
+"choice": true,
+"text": {
+"en": "La fatigue ne justifie pas toujours tout, Monsieur. Prenez du repos."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"exit": true
+}
+],
+"text": {
+"en": "Ma nervosité ? Non, Inspecteur. C’est simplement de la fatigue.\r\nOn a tendance à oublier qu’avant d’être un suspect…je suis aussi celui qui l’a trouvée. \r\nAlors oui, je préférerais que tout ça se termine rapidement.\r\nPas pour éviter vos questions. Mais pour pouvoir… passer à autre chose.\r\nIl y avait un repas prévu avec son patron et un ami proche.\r\nsi cela peut vous aider.\r\n\t "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+},
+{
+"id": 20,
+"sentences": [
+{
+"id": 30,
+"choice": true,
+"sentences": [
+{
+"id": 34,
+"text": {
+"en": "Vous allez trop loin, Inspecteur.\r\nMettre de l’ordre dans sa propre maison n’a rien d’un crime.\r\nJe maintiens simplement ce qui reste. Parce que contrairement à vous, je dois continuer à vivre ici.\r\nAvec ce que vous appelez des “preuves”.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "On dirait surtout que vous rangez les preuves en même temps que ses affaires. Qu'est-ce qui vous fait le plus peur ? Son absence, ou ce que la police pourrait trouver dans ce \"confort\" ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 31,
+"choice": true,
+"sentences": [
+{
+"id": 35,
+"text": {
+"en": "Se préparer à ça ? Non, Inspecteur. \r\nOn ne se prépare pas à trouver la personne avec qui on a partagé sa vie morte dans son propre salon. \r\nOn s’adapte. C’est différent."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "Je comprends. On s'accroche aux routines pour ne pas se noyer.Mais ce détachement..., On dirait que vous vous étiez préparé à ce moment bien avant qu'il n'arrive"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 32,
+"choice": true,
+"sentences": [
+{
+"id": 36,
+"text": {
+"en": "Vous ne la connaissiez pas. Alors ne prétendez pas savoir ce qu’elle aurait pensé.\r\nVous voyez une absence de réaction.\r\nVous y mettez du mépris. Moi, j’y vois simplement la seule façon de continuer à respirer. \r\nSi cela vous paraît insultant, c’est que vous avez encore la chance de ne pas comprendre. \r\nEt je vous conseille de la garder.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK",
+"exit": true
+}
+],
+"text": {
+"en": "Si c'est là votre manière de lui rendre hommage, c'est une insulte à sa mémoire."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "Vous n'avez aucune idée de ce qui se passait derrièreces portes. \r\nLe \"confort\", comme vous dites, est la seule chose qui m'empêche de sombrer totalement. \r\nSi je m'arrête de vivre, si je laisse le chaos s'installer, alors elle sera vraiment partie. \r\nNe confondez pas mon silence avec de l'indifférence."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_MARK",
+"anim": "TALK"
+}
+]
+},
+"nextID": 37
+}
+},
+{
+"sid": 30,
+"uid": "D_TIMOTE",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 1,
+"text": {
+"en": "Je suis Tim-Tim ! Le petit frère... Ma sœur est partie faire dodo pour toujours. \r\nElle a froid aux pieds maintenant, vous ne trouvez pas ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 2,
+"choice": true,
+"text": {
+"en": "Pourquoi parles-tu de ses pieds, Timothée ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 5
+},
+{
+"id": 3,
+"choice": true,
+"text": {
+"en": "Tu as vu quelque chose avant qu'elle s'endorme ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 10
+},
+{
+"id": 4,
+"choice": true,
+"text": {
+"en": "Tu n'as pas l'air triste pour ta sœur."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 44
+}
+],
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+},
+{
+"id": 5,
+"sentences": [
+{
+"id": 6,
+"choice": true,
+"sentences": [
+{
+"id": 11,
+"sentences": [
+{
+"id": 12,
+"choice": true,
+"text": {
+"en": "Où est la chaussure manquante ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 61
+},
+{
+"id": 13,
+"choice": true,
+"text": {
+"en": "Elle aimait danser ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 64
+},
+{
+"id": 14,
+"choice": true,
+"text": {
+"en": "Tu l'as aidée comment ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 67
+}
+],
+"text": {
+"en": "Elle n'en a plus besoin pour danser.\r\nC'était trop lourd pour elle. \r\nAlors je l'ai aidée... \r\nà être plus légère."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Tu lui a emprunté quelque chose, Timothée ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 7,
+"choice": true,
+"sentences": [
+{
+"id": 16,
+"sentences": [
+{
+"id": 17,
+"choice": true,
+"text": {
+"en": "Tu parles de celles qu'elle portait ce soir ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 63
+},
+{
+"id": 18,
+"choice": true,
+"text": {
+"en": "Tu es obsédé par des détails insignifiants ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 61
+},
+{
+"id": 19,
+"choice": true,
+"text": {
+"en": "C'est toi qui lui as enlevées? FIN 9 \t"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 69
+}
+],
+"text": {
+"en": "Le cuir fait un bruit de craquement... comme des os qui se brisent. Les siennes étaient silencieuses. Comme des petits chats morts."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Pourquoi regardes-tu mes chaussures ainsi ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 8,
+"choice": true,
+"sentences": [
+{
+"id": 20,
+"sentences": [
+{
+"id": 21,
+"choice": true,
+"text": {
+"en": "Mark ne te laissait pas l'approcher ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 65
+},
+{
+"id": 22,
+"choice": true,
+"text": {
+"en": "Tu voulais qu'elle ne bouge plus ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 62
+},
+{
+"id": 23,
+"choice": true,
+"text": {
+"en": "Elle savait que tu l'observais ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 63
+}
+],
+"text": {
+"en": "Je m'asseyais par terre, près du canapé. Je ne disais rien. \r\nJe regardais juste... la forme de ses pas sur le tapis.\r\nC'était ma sœur à moi."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Tu étais très proche d'elle, elle te manque ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "pour rien, il m'arrive d'oublier de quoi je parle, ou même ce que je peux faire parfois"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+},
+{
+"id": 10,
+"sentences": [
+{
+"id": 24,
+"choice": true,
+"sentences": [
+{
+"id": 28,
+"sentences": [
+{
+"id": 31,
+"choice": true,
+"text": {
+"en": "C'était son amant ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 64
+},
+{
+"id": 32,
+"choice": true,
+"text": {
+"en": "Il était comment, aujourd'hui, Monsieur Charles ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 66
+},
+{
+"id": 33,
+"choice": true,
+"text": {
+"en": "Tu les espionnais ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 62
+}
+],
+"text": {
+"en": "Monsieur Charles ! Il faisait des bruits bizarres avec elle dans le bureau."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "C'est qui, l'ombre qui sent l'argent ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 25,
+"choice": true,
+"sentences": [
+{
+"id": 35,
+"sentences": [
+{
+"id": 36,
+"choice": true,
+"text": {
+"en": "Tu as vu le tueur ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 68
+},
+{
+"id": 37,
+"choice": true,
+"text": {
+"en": "Tu as touché au sang ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 67
+},
+{
+"id": 38,
+"choice": true,
+"text": {
+"en": "Pourquoi te caché a ce moment là ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 61
+}
+],
+"text": {
+"en": "j'était caché, j'aime les regardé.\r\nMais y'avait trop de rouge par terre, je n'aime pas le rouge, ça fait peur."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Où étais-tu caché pendant le crime ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 27,
+"choice": true,
+"sentences": [
+{
+"id": 30,
+"sentences": [
+{
+"id": 39,
+"choice": true,
+"text": {
+"en": "Tu détestes Mark ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 65
+},
+{
+"id": 40,
+"choice": true,
+"text": {
+"en": "C'est lui qui l'a tuée ? "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 70
+},
+{
+"id": 41,
+"choice": true,
+"text": {
+"en": "Mark ne l'aimait pas "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 72
+}
+],
+"text": {
+"en": "Le grand méchant Mark.\r\nIl a pris sa main, il a mis une bague, et elle a arrêté de rire."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Qui a volé la vie de ta sœur ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "J'ai vu des ombres. Des ombres qui font des bisous qui piquent. Des ombres qui sentent le bureau et l'argent."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+},
+{
+"id": 44,
+"sentences": [
+{
+"id": 45,
+"choice": true,
+"sentences": [
+{
+"id": 48,
+"sentences": [
+{
+"id": 51,
+"choice": true,
+"text": {
+"en": "Elle te disait souvent non ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 62
+},
+{
+"id": 52,
+"choice": true,
+"text": {
+"en": "Tu es un monstre.\" "
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 69
+},
+{
+"id": 53,
+"choice": true,
+"text": {
+"en": "Qu'est-ce qu'elle ne voulait pas ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 71
+}
+],
+"text": {
+"en": "Hihi ! Oui. Parce que les morts ne peuvent plus dire 'Non, Timothée, s'il te plaît'."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Le silence te fait rire, Timothée ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 46,
+"choice": true,
+"sentences": [
+{
+"id": 49,
+"sentences": [
+{
+"id": 54,
+"choice": true,
+"text": {
+"en": "Monsieur Charles était en colère ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 66
+},
+{
+"id": 55,
+"choice": true,
+"text": {
+"en": "C'est Mark le monsieur en colère ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 65
+},
+{
+"id": 57,
+"choice": true,
+"text": {
+"en": "C'est toi qui l'as cachée ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 70
+}
+],
+"text": {
+"en": "Un grand jouet qui brille ? C'est pas pour les enfants. C'est pour les messieurs en colère."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Tu sais où est l'arme du crime ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+},
+{
+"id": 47,
+"choice": true,
+"sentences": [
+{
+"id": 50,
+"sentences": [
+{
+"id": 58,
+"choice": true,
+"text": {
+"en": "Tu as d'autres chaussures volées ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 61
+},
+{
+"id": 59,
+"choice": true,
+"text": {
+"en": "Tu es complètement fou.\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 68
+},
+{
+"id": 60,
+"choice": true,
+"text": {
+"en": "Au revoir, Timothée.\" \r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 72
+}
+],
+"text": {
+"en": "Ma chambre est pleine de chaussures. Elles me regardent. Elles ont faim."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+}
+],
+"text": {
+"en": "Tu veux retourner jouer dans ta chambre ?"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+],
+"text": {
+"en": "La mort c'est juste un grand silence. \r\nC'est rigolo le silence. \r\nOn entend mieux les secrets qui rampent sous les portes."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK"
+},
+{
+"id": 61,
+"text": {
+"en": "C'est doux, le vide... On dirait qu'elle est encore là, juste dans le creux de ma main. \r\nVous ne sentez pas ? Cette odeur de rose et de poussière ? j'ai toujours aimez voir ça."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 62,
+"text": {
+"en": "Maintenant, elle ne me dira plus d'aller jouer ailleurs. Je peux rester près d'elle.\r\n Je peux lui brosser les cheveux et veiller à ce que ses talons ne touchent jamais le sol froid."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 63,
+"text": {
+"en": "Les jolies choses ne doivent pas s'user. Dans la terre, on ne s'use pas. On reste parfait. \r\nSans une égratignure sur la cheville."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 64,
+"text": {
+"en": "Monsieur Charles lui donnait des enveloppes et elle lui donnait des bisous. \r\nC'est un secret de grande personne."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 65,
+"text": {
+"en": "Le mari méchant ! Il a volé ma sœur, alors le ciel lui a volé sa femme.\r\n C'est juste."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 66,
+"text": {
+"en": "Monsieur Charles transpirait beaucoup aujourd'hui. \r\nIl avait les mains qui tremblent comme des feuilles."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 67,
+"text": {
+"en": "J'ai gardé le plus beau morceau. Celui qui ne parle pas, celui qui ne s'enfuit pas.\r\n Il est caché là où le soleil ne va jamais."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 68,
+"text": {
+"en": "Le cheval a mangé la lune, et le couteau est devenu une fourchette. Hihi !"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 69,
+"text": {
+"en": "SORTIE ! SORTIE ! MAMAN DIT QUE VOUS ÊTES UN MÉCHANT !"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 70,
+"text": {
+"en": "Il est couvert de sang et sourit bêtement. \"J'ai aidé le rouge à sortir de son corps."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 71,
+"text": {
+"en": "Il y a un grand trou noir dans la maison. Et vous allez tomber dedans aussi."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 72,
+"text": {
+"en": "Dodo maintenant. Tout le monde doit faire dodo. Chuuuut."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_TIMOTE",
+"anim": "TALK",
+"exit": true
+}
+]
+},
+"nextID": 73
+}
+},
+{
+"sid": 31,
+"uid": "D_PATRICK_CUISINE",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 1,
+"text": {
+"en": "Alors Inspecteur... On y est. Vous avez parlé à tout le monde.\r\nRegardez-les bien. L'un d'eux est un monstre.\r\nMais soyez sûr de vous. Si on exécute un innocent, il n'y aura pas de retour en arrière. La justice ne pardonne pas l'erreur.\r\nAlors dites-moi... Qui est Richard le Rouge ?\r\n"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 2,
+"choice": true,
+"text": {
+"en": "C'est Mark, le mari."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 6
+},
+{
+"id": 3,
+"choice": true,
+"text": {
+"en": "C'est Charles, le patron."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 7
+},
+{
+"id": 4,
+"choice": true,
+"text": {
+"en": "C'est Timothée, le frère."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 8
+},
+{
+"id": 5,
+"choice": true,
+"text": {
+"en": "C'est Xavier, l'ami."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"goto": 9
+}
+],
+"speaker": "O_POLICIER",
+"anim": "TALK"
+},
+{
+"id": 6,
+"text": {
+"en": "Mark ? Je n'arrive pas à y croire, mais je crois en vous."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"goto": 15
+},
+{
+"id": 7,
+"text": {
+"en": "Charles? c'est vrai qu'il est authentique, comme s'il se sentait supérieur"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"goto": 15
+},
+{
+"id": 8,
+"text": {
+"en": "c'est vrai qu'il est dérangé, il me met sacrément mal à l'aise"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"goto": 15
+},
+{
+"id": 9,
+"text": {
+"en": "Xavier ? L'ami fidèle ? Je n'arrive pas à y croire.\r\nMais on a l'arme du crime. Regardez-le, il ne cherche même plus à nier."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"goto": 16
+},
+{
+"id": 15,
+"text": {
+"en": "INSPECTEUR, ON A TUE LA MAUVAISE PERSONNE , UN INNOCENT. \r\nLe vrai Richard est toujours dehors, quelque pars.\r\nl'enquête est un ECHEC !"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"anim": "TALK",
+"exit": true
+},
+{
+"id": 16,
+"text": {
+"en": "Bravo Inspecteur. Richard le Rouge ne fera plus jamais de mal à personne.\r\nla justice a vaincu !"
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"speaker": "O_POLICIER",
+"exit": true
+}
+]
+},
+"nextID": 17
+}
+},
+{
+"sid": 32,
+"uid": "D_TALK_LOCKED",
+"content": {
+"sentence": {
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+},
+"sentences": [
+{
+"id": 2,
+"choice": true,
+"text": {
+"en": "Je devrais d'abord parler aux autres avant."
+},
+"voice": {
+"en": [
+{},
+{},
+{},
+{}
+]
+}
+}
+]
+},
+"nextID": 3
+}
+}
+],
+"items": [
+{
+"sid": 17,
+"uid": "I_FLUOR",
+"content": {
+"title": {
+"en": "fluor"
+}
+},
+"icons": [
+{
+"image": {
+"aid": "b93372321eae1565"
+},
+"texture": {
+"aid": "319c589be5581e1e"
+}
+},
+{},
+{},
+{}
+]
+}
+]
+}
